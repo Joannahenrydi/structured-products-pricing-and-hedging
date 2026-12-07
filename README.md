@@ -68,9 +68,13 @@ to 100% across settings, with 32 replications per setting. The full
 suite passed and a second run reproduced the CSV byte for byte in the same
 environment.
 
-## Research roadmap
+## Under Development
 
-Phases 2–6 cover Snowball and FCN terms and barrier monitoring, Greeks,
-Heston and implied-volatility calibration, dynamic hedging and PnL attribution,
-and independent model validation. The current baseline covers European vanilla
-options under constant-parameter GBM.
+Phase 1 covers European vanilla pricing and Monte Carlo benchmarks under
+constant-parameter GBM. The following project goals are pending:
+
+- Configurable Snowball and FCN contracts, payoffs, and barrier monitoring
+- Greeks and sensitivity analysis
+- Heston pricing and implied-volatility calibration
+- Dynamic hedging and PnL attribution
+- Independent structured-product model validation and stress testing
