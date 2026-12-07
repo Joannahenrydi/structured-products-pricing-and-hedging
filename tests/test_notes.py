@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 
 from qquant.hedging import hedge
-from qquant.note_pricing import Market, greeks, price
+from qquant.note_pricing import Market, greek_samples, greeks, price, roll_samples
 from qquant.notes import Note
 
 
@@ -42,6 +42,34 @@ class StructuredNoteTests(unittest.TestCase):
         estimate = price(self.fcn, market, normals, day=3)
         result = greeks(self.fcn, market, normals, day=3, vol_bump=.0005)
         self.assertAlmostEqual(result["theta_one_day"], 1020 - estimate.price)
+
+    def test_roll_decomposes_coupon_and_event_jump(self):
+        market = Market(100, .03, .01, .25)
+        normals = np.random.default_rng(2).standard_normal((256, 3))
+        roll = roll_samples(self.fcn, market, normals, day=1)
+        np.testing.assert_allclose(roll["cashflow"], 20)
+        np.testing.assert_allclose(roll["event_day_jump"], 20)
+        np.testing.assert_allclose(roll["total_return_roll"],
+                                   roll["ex_cashflow_theta"] + roll["cashflow"])
+        np.testing.assert_allclose(roll["total_return_roll"],
+                                   roll["frozen_state_theta"] + roll["event_day_jump"])
+
+    def test_ko_roll_terminates_but_frozen_state_continues(self):
+        market = Market(110, .03, .01, .25)
+        normals = np.zeros((3, 3))
+        roll = roll_samples(self.snowball, market, normals, day=1)
+        np.testing.assert_allclose(roll["cashflow"], 1020)
+        np.testing.assert_allclose(roll["total_return_roll"] - roll["ex_cashflow_theta"], 1020)
+        self.assertIsNotNone(roll["event_day_jump"])
+        maturity = roll_samples(self.snowball, market, normals[:, :1], day=3)
+        self.assertIsNone(maturity["event_day_jump"])
+        self.assertIsNone(maturity["frozen_state_theta"])
+
+    def test_repeated_paths_have_zero_greek_sampling_variance(self):
+        market = Market(100, .03, .01, .25)
+        samples, _ = greek_samples(self.fcn, market, np.zeros((4, 4)))
+        for values in samples.values():
+            self.assertEqual(values.std(ddof=1), 0)
 
     def test_self_financing_hedge_ledger_and_termination(self):
         market = Market(100, .03, .01, .2)

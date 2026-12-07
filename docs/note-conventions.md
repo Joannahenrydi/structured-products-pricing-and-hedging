@@ -31,9 +31,9 @@ Delta, Gamma, Vega and Rho use central differences and reuse the same normal
 draws on bumped paths. Barriers, strike and observation dates stay fixed.
 Delta is in shares per note, Gamma in shares per spot unit, Vega in cash per
 one percentage-point volatility move, and Rho in cash per 100 bp rate move.
-Reported one-day Theta is the change in value at unchanged spot, including
-any cashflow and state transition at the next observation. On coupon and
-barrier dates this is a roll scenario with discrete events.
+The original one-day Theta output is a total-return roll at unchanged spot.
+The [validation study](validation-study.md) separates ex-cashflow mark change,
+total return, frozen-state carry and the event-day jump.
 
 The hedge takes the issuer's liability. It invests the initial premium,
 trades stock to the investor-value Delta and funds stock purchases through
@@ -55,8 +55,8 @@ uses a 5 bp one-way trading fee.
 
 ## Limits
 
-The grid does not capture intraday barrier breaches. The experiment has 64
-synthetic realized paths, so tail and average P&L estimates are noisy. Central
+The grid does not capture intraday barrier breaches. The original experiment has 64 synthetic realized paths. The separate
+validation experiment uses 1,024 paths with paired bootstrap intervals. Central
 finite differences can be unstable around barriers. The base run reports a
 second spot bump to illustrate this effect. Heston and calibration, multi-name
 structures, continuous barrier corrections, market data validation and

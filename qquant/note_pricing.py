@@ -52,9 +52,9 @@ def delta(note, market, normals, *, day=0, knocked_in=False, spot_bump=.01):
     return float((up - down).mean() / (2 * h))
 
 
-def greeks(note, market, normals, *, day=0, knocked_in=False, spot_bump=.01,
-           vol_bump=.01, rate_bump=.001):
-    """Theta measures one observation day of carry at unchanged spot, in cash units."""
+def greek_samples(note, market, normals, *, day=0, knocked_in=False, spot_bump=.01,
+                  vol_bump=.01, rate_bump=.001):
+    """Pathwise finite-difference contributions, coupled across all bumps."""
     if not 0 < spot_bump < 1 or not 0 < vol_bump <= market.volatility or rate_bump <= 0:
         raise ValueError("Require positive central bumps and nonnegative bumped volatility")
 
@@ -65,19 +65,44 @@ def greeks(note, market, normals, *, day=0, knocked_in=False, spot_bump=.01,
     h = market.spot * spot_bump
     base = value()
     up, down = value(spot=market.spot + h), value(spot=market.spot - h)
-    ki, terminal, flow = note.event(day + 1, market.spot, knocked_in)
-    rolled = float(flow)
-    if not terminal:
-        rolled += path_values(note, market, normals[:, 1:],
-                              day=day + 1, knocked_in=ki)
     return {
-        "delta": float(((up - down) / (2 * h)).mean()),
-        "gamma": float(((up - 2 * base + down) / h**2).mean()),
-        "vega_per_vol_point": float((value(volatility=market.volatility + vol_bump)
-                                    - value(volatility=market.volatility - vol_bump)).mean()
-                                    / (2 * vol_bump) * .01),
-        "rho_per_100bp": float((value(rate=market.rate + rate_bump)
-                                - value(rate=market.rate - rate_bump)).mean()
-                                / (2 * rate_bump) * .01),
-        "theta_one_day": float(np.mean(rolled - base)),
+        "delta": (up - down) / (2 * h),
+        "gamma": (up - 2 * base + down) / h**2,
+        "vega_per_vol_point": (value(volatility=market.volatility + vol_bump)
+                               - value(volatility=market.volatility - vol_bump))
+                              / (2 * vol_bump) * .01,
+        "rho_per_100bp": (value(rate=market.rate + rate_bump)
+                         - value(rate=market.rate - rate_bump)) / (2 * rate_bump) * .01,
+    }, base
+
+
+def roll_samples(note, market, normals, *, day=0, knocked_in=False, base=None):
+    """Split an unchanged-spot overnight scenario into mark, cash and event effects."""
+    if base is None:
+        base = path_values(note, market, normals, day=day, knocked_in=knocked_in)
+    ki, terminal, flow = note.event(day + 1, market.spot, knocked_in)
+    remaining = np.zeros_like(base)
+    frozen = None
+    if day + 1 < note.maturity:
+        frozen = path_values(note, market, normals[:, 1:], day=day + 1, knocked_in=knocked_in)
+        if not terminal:
+            remaining = (path_values(note, market, normals[:, 1:], day=day + 1, knocked_in=ki)
+                         if ki != knocked_in else frozen)
+    cash = np.full_like(base, float(flow))
+    return {
+        "ex_cashflow_theta": remaining - base,
+        "cashflow": cash,
+        "total_return_roll": remaining + cash - base,
+        "frozen_state_theta": None if frozen is None else frozen - base,
+        "event_day_jump": None if frozen is None else remaining + cash - frozen,
     }
+
+
+def greeks(note, market, normals, *, day=0, knocked_in=False, spot_bump=.01,
+           vol_bump=.01, rate_bump=.001):
+    """Point estimates. The legacy theta_one_day key represents total return roll."""
+    samples, base = greek_samples(note, market, normals, day=day, knocked_in=knocked_in,
+                                  spot_bump=spot_bump, vol_bump=vol_bump, rate_bump=rate_bump)
+    roll = roll_samples(note, market, normals, day=day, knocked_in=knocked_in, base=base)
+    return {**{name: float(values.mean()) for name, values in samples.items()},
+            "theta_one_day": float(roll["total_return_roll"].mean())}

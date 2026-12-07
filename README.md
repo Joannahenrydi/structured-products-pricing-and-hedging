@@ -8,7 +8,11 @@ The engine prices configurable single-name Snowballs and FCNs under risk-neutral
 
 - At **16,384 payoff evaluations**, control variates reduced synthetic European call pricing RMSE by **61.84%**, from **0.19569** to **0.07467**, against Black–Scholes.
 - On the 16,384-path synthetic note benchmark, the Snowball and FCN priced at **1,005.91** and **1,008.23** per 1,000 notional.
-- Across 64 shared synthetic realized paths, daily Delta hedging reduced P&L standard deviation from **78.63 to 26.54** for the Snowball and **68.22 to 22.63** for the FCN versus the funded unhedged liability. The experiment includes 5 bps one-way costs and a volatility mismatch.
+- Across 1,024 paired synthetic realized paths and four seeds, daily Delta hedging reduced P&L standard deviation from **73.37 to 26.24** for the Snowball and **63.02 to 22.51** for the FCN. The experiment includes 5 bps one-way costs and a volatility mismatch.
+
+## Greeks and hedge robustness
+
+The [validation study](docs/validation-study.md) reports bump- and path-count convergence diagnostics with Monte Carlo confidence intervals, separates event-day cashflows from changes in mark, and reports paired hedge comparisons and bootstrap tail intervals.
 
 ## Research Figure
 
@@ -47,7 +51,7 @@ Price each note on 16,384 risk-neutral paths. Reuse normal draws across Greek bu
 | Gamma (shares per spot unit) | −0.5349 | −0.4755 |
 | Vega (cash per volatility point) | −2.7442 | −2.3621 |
 | Rho (cash per 100 bp) | −1.4119 | −1.5050 |
-| Theta (cash for one unchanged-spot day) | 0.4489 | 0.4027 |
+| Total-return roll (cash for one unchanged-spot day) | 0.4489 | 0.4027 |
 | Unhedged P&L standard deviation | 78.63 | 68.22 |
 | Daily hedge P&L standard deviation | 26.54 | 22.63 |
 | Five-day hedge P&L standard deviation | 31.02 | 25.92 |
@@ -68,7 +72,7 @@ See [Reproduce](#reproduce) for the note and original vanilla experiments.
 
 ## Limitations
 
-The structured benchmark assumes single-name GBM, discrete monitoring, flat funding, simplified cash dividends and synthetic market inputs.
+The structured benchmark assumes single-name GBM, discrete monitoring, flat funding, simplified cash dividends and synthetic market inputs. See the [larger hedge and Greek study](docs/validation-study.md) for sampling uncertainty and model limitations.
 
 ## Research Status
 

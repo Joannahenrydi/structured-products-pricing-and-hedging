@@ -1,0 +1,546 @@
+{
+  "data": "synthetic",
+  "paths": 1024,
+  "paths_per_seed": 256,
+  "realized_seeds": [
+    20261207,
+    20261208,
+    20261209,
+    20261210
+  ],
+  "inner_seed": 20261212,
+  "bootstrap_seed": 20261213,
+  "bootstrap_replicates": 2000,
+  "results": {
+    "snowball": {
+      "pooled": {
+        "unhedged": {
+          "mean_pnl": 10.734241064744014,
+          "pnl_std": 73.36588625828261,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188069,
+            "stock_moves": 0.0,
+            "financing": 5.728467862478284,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1000.9002717165406
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13
+        },
+        "daily": {
+          "mean_pnl": 10.988198527568024,
+          "pnl_std": 26.239277451508435,
+          "pnl_05_quantile": -11.66862442855337,
+          "mean_attribution": {
+            "premium": 1005.9060449188069,
+            "stock_moves": 3.9030015019530433,
+            "financing": 4.102780905511778,
+            "dividends": 0.5381942852901536,
+            "trading_costs": -2.5615513674528607,
+            "note_payments": -1000.9002717165406
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-12
+        },
+        "every_5_days": {
+          "mean_pnl": 12.413023781989466,
+          "pnl_std": 37.540585384851695,
+          "pnl_05_quantile": -21.273443000232078,
+          "mean_attribution": {
+            "premium": 1005.9060449188069,
+            "stock_moves": 3.862367690724077,
+            "financing": 4.113381129226319,
+            "dividends": 0.5363622236334119,
+            "trading_costs": -1.104860463860264,
+            "note_payments": -1000.9002717165406
+          },
+          "maximum_ledger_gap": 1.3180567748349858e-12
+        }
+      },
+      "paired": {
+        "daily_minus_unhedged": {
+          "mean_pnl_difference": 0.2539574628240111,
+          "mean_pnl_difference_ci": [
+            -4.277465275524586,
+            4.5113323547047015
+          ],
+          "pnl_05_quantile_difference": 9.852673347653523,
+          "pnl_05_quantile_difference_ci": [
+            8.163783334704679,
+            11.166827306762315
+          ],
+          "pathwise_difference_05_quantile": -176.48095904181417
+        },
+        "every_5_days_minus_unhedged": {
+          "mean_pnl_difference": 1.678782717245454,
+          "mean_pnl_difference_ci": [
+            -2.4333376381340024,
+            5.740787936351288
+          ],
+          "pnl_05_quantile_difference": 0.2478547759748153,
+          "pnl_05_quantile_difference_ci": [
+            -5.719428616692127,
+            2.805656441359247
+          ],
+          "pathwise_difference_05_quantile": -162.19492294490433
+        },
+        "daily_minus_every_5_days": {
+          "mean_pnl_difference": -1.4248252544214433,
+          "mean_pnl_difference_ci": [
+            -3.473995005882756,
+            0.6293225381762796
+          ],
+          "pnl_05_quantile_difference": 9.604818571678708,
+          "pnl_05_quantile_difference_ci": [
+            6.9446210145934355,
+            15.17362398373606
+          ],
+          "pathwise_difference_05_quantile": -53.4842059083245
+        }
+      },
+      "by_seed": {
+        "20261207": {
+          "unhedged": {
+            "mean_pnl": 11.740645070656411,
+            "pnl_std": 77.98905044775402,
+            "pnl_05_quantile": -21.521297776206893,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 0.0,
+              "financing": 5.607464324071534,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -999.7728641722214
+            },
+            "maximum_ledger_gap": 2.2737367544323206e-13
+          },
+          "daily": {
+            "mean_pnl": 10.336821772517817,
+            "pnl_std": 24.601861191333665,
+            "pnl_05_quantile": -10.50509835341191,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 2.1369189268590665,
+              "financing": 3.986455534938738,
+              "dividends": 0.5332365410112971,
+              "trading_costs": -2.4529699768763664,
+              "note_payments": -999.7728641722214
+            },
+            "maximum_ledger_gap": 1.730171561575844e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 11.997136052260316,
+            "pnl_std": 36.95078963269623,
+            "pnl_05_quantile": -18.90147617938993,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 2.3612942540212485,
+              "financing": 3.997705919046461,
+              "dividends": 0.5316395690840248,
+              "trading_costs": -1.0266844364764411,
+              "note_payments": -999.7728641722214
+            },
+            "maximum_ledger_gap": 1.1795009413617663e-12
+          }
+        },
+        "20261208": {
+          "unhedged": {
+            "mean_pnl": 10.839409565419437,
+            "pnl_std": 71.42159536633027,
+            "pnl_05_quantile": -21.521297776206893,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 0.0,
+              "financing": 5.607513686800854,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1000.6741490401878
+            },
+            "maximum_ledger_gap": 2.2737367544323206e-13
+          },
+          "daily": {
+            "mean_pnl": 9.849857422991937,
+            "pnl_std": 25.00393453532156,
+            "pnl_05_quantile": -13.02934591830035,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 2.3332926682116035,
+              "financing": 4.167416577679926,
+              "dividends": 0.4769654416194777,
+              "trading_costs": -2.3597131431378218,
+              "note_payments": -1000.6741490401878
+            },
+            "maximum_ledger_gap": 1.2647660696529783e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 13.28423041640562,
+            "pnl_std": 34.43780373593484,
+            "pnl_05_quantile": -18.645429927020796,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 4.474894594367411,
+              "financing": 4.159943533692736,
+              "dividends": 0.48113769357381686,
+              "trading_costs": -1.063641283847144,
+              "note_payments": -1000.6741490401878
+            },
+            "maximum_ledger_gap": 1.3180567748349858e-12
+          }
+        },
+        "20261209": {
+          "unhedged": {
+            "mean_pnl": 9.049457247005323,
+            "pnl_std": 70.53081591930399,
+            "pnl_05_quantile": -21.521297776206893,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 0.0,
+              "financing": 5.844430229582185,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1002.7010179013832
+            },
+            "maximum_ledger_gap": 2.2737367544323206e-13
+          },
+          "daily": {
+            "mean_pnl": 10.682434180080007,
+            "pnl_std": 23.300816063653755,
+            "pnl_05_quantile": -11.424979177676562,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 5.274450358097963,
+              "financing": 4.200268128854456,
+              "dividends": 0.5456192198564309,
+              "trading_costs": -2.542930544152158,
+              "note_payments": -1002.7010179013832
+            },
+            "maximum_ledger_gap": 1.390443316040546e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 9.383883968968568,
+            "pnl_std": 35.77975558062449,
+            "pnl_05_quantile": -20.918309889830148,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 2.5478718078146083,
+              "financing": 4.189423105549464,
+              "dividends": 0.5473013510236157,
+              "trading_costs": -1.105739312842453,
+              "note_payments": -1002.7010179013832
+            },
+            "maximum_ledger_gap": 1.1084466677857563e-12
+          }
+        },
+        "20261210": {
+          "unhedged": {
+            "mean_pnl": 11.307452375894883,
+            "pnl_std": 73.69801585464344,
+            "pnl_05_quantile": -21.521297776206893,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 0.0,
+              "financing": 5.854463209458561,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1000.4530557523699
+            },
+            "maximum_ledger_gap": 2.2737367544323206e-13
+          },
+          "daily": {
+            "mean_pnl": 13.083680734682336,
+            "pnl_std": 31.344750657457762,
+            "pnl_05_quantile": -12.490722576094896,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 5.867344054643541,
+              "financing": 4.056983380573991,
+              "dividends": 0.5969559386734083,
+              "trading_costs": -2.8905918056450957,
+              "note_payments": -1000.4530557523699
+            },
+            "maximum_ledger_gap": 2.2737367544323206e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 14.986844690323363,
+            "pnl_std": 42.49059001230043,
+            "pnl_05_quantile": -31.174396618121335,
+            "mean_attribution": {
+              "premium": 1005.9060449188069,
+              "stock_moves": 6.065410106693039,
+              "financing": 4.106451958616615,
+              "dividends": 0.5853702808521904,
+              "trading_costs": -1.2233768222750174,
+              "note_payments": -1000.4530557523699
+            },
+            "maximum_ledger_gap": 1.1013412404281553e-12
+          }
+        }
+      }
+    },
+    "fcn": {
+      "pooled": {
+        "unhedged": {
+          "mean_pnl": 9.021604827734865,
+          "pnl_std": 63.017094301108415,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945955,
+            "stock_moves": 0.0,
+            "financing": 5.688289487179409,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1004.8992951540406
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13
+        },
+        "daily": {
+          "mean_pnl": 9.501365395998725,
+          "pnl_std": 22.51471226192799,
+          "pnl_05_quantile": -10.405055577497494,
+          "mean_attribution": {
+            "premium": 1008.2326104945955,
+            "stock_moves": 3.598183641344568,
+            "financing": 4.310546676255143,
+            "dividends": 0.4571144336622028,
+            "trading_costs": -2.197794695818536,
+            "note_payments": -1004.8992951540406
+          },
+          "maximum_ledger_gap": 1.6200374375330284e-12
+        },
+        "every_5_days": {
+          "mean_pnl": 10.704249299112,
+          "pnl_std": 32.11392049573254,
+          "pnl_05_quantile": -19.150558385624116,
+          "mean_attribution": {
+            "premium": 1008.2326104945955,
+            "stock_moves": 3.5400540888972656,
+            "financing": 4.3277768872181115,
+            "dividends": 0.4527942393879042,
+            "trading_costs": -0.9496912569466182,
+            "note_payments": -1004.8992951540406
+          },
+          "maximum_ledger_gap": 1.6200374375330284e-12
+        }
+      },
+      "paired": {
+        "daily_minus_unhedged": {
+          "mean_pnl_difference": 0.4797605682638582,
+          "mean_pnl_difference_ci": [
+            -3.3846389267782393,
+            4.057270831803113
+          ],
+          "pnl_05_quantile_difference": 8.859844347977726,
+          "pnl_05_quantile_difference_ci": [
+            7.464524497031448,
+            9.89465262858107
+          ],
+          "pathwise_difference_05_quantile": -148.366172173358
+        },
+        "every_5_days_minus_unhedged": {
+          "mean_pnl_difference": 1.6826444713771336,
+          "mean_pnl_difference_ci": [
+            -1.942840358587779,
+            5.191079715771887
+          ],
+          "pnl_05_quantile_difference": 0.11434153985110385,
+          "pnl_05_quantile_difference_ci": [
+            -4.152781826420622,
+            2.2230880765633274
+          ],
+          "pathwise_difference_05_quantile": -134.6693914776159
+        },
+        "daily_minus_every_5_days": {
+          "mean_pnl_difference": -1.2028839031132759,
+          "mean_pnl_difference_ci": [
+            -2.937411347634705,
+            0.5375680708708194
+          ],
+          "pnl_05_quantile_difference": 8.745502808126622,
+          "pnl_05_quantile_difference_ci": [
+            6.420304378907863,
+            12.871602373048361
+          ],
+          "pathwise_difference_05_quantile": -45.71095962760538
+        }
+      },
+      "by_seed": {
+        "20261207": {
+          "unhedged": {
+            "mean_pnl": 10.201025471253656,
+            "pnl_std": 67.96037822323233,
+            "pnl_05_quantile": -19.26489992547522,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 0.0,
+              "financing": 5.569404148879063,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1003.6009891722214
+            },
+            "maximum_ledger_gap": 2.3447910280083306e-13
+          },
+          "daily": {
+            "mean_pnl": 8.875568461735849,
+            "pnl_std": 21.15185956987294,
+            "pnl_05_quantile": -9.32829580464471,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 1.7024874788076003,
+              "financing": 4.190863178122761,
+              "dividends": 0.4542772610000124,
+              "trading_costs": -2.103680778569025,
+              "note_payments": -1003.6009891722214
+            },
+            "maximum_ledger_gap": 1.4130918657428992e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 10.199704760613411,
+            "pnl_std": 31.541211803047464,
+            "pnl_05_quantile": -17.441504646621695,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 1.7922806267100673,
+              "financing": 4.208166261970454,
+              "dividends": 0.45024850286776663,
+              "trading_costs": -0.8826119533093524,
+              "note_payments": -1003.6009891722214
+            },
+            "maximum_ledger_gap": 1.0134115768778429e-12
+          }
+        },
+        "20261208": {
+          "unhedged": {
+            "mean_pnl": 9.162842609448747,
+            "pnl_std": 60.88086571656285,
+            "pnl_05_quantile": -19.26489992547522,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 0.0,
+              "financing": 5.569224905040448,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1004.6389927901878
+            },
+            "maximum_ledger_gap": 2.3092638912203256e-13
+          },
+          "daily": {
+            "mean_pnl": 8.529590683904987,
+            "pnl_std": 21.361109357124008,
+            "pnl_05_quantile": -11.210167917036102,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 2.2034003086710334,
+              "financing": 4.353828899328347,
+              "dividends": 0.40335152634542515,
+              "trading_costs": -2.024607754848033,
+              "note_payments": -1004.6389927901878
+            },
+            "maximum_ledger_gap": 1.361133428190442e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 11.469555402458479,
+            "pnl_std": 29.539593556653063,
+            "pnl_05_quantile": -16.930890054696775,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 4.029877107345393,
+              "financing": 4.356030334805669,
+              "dividends": 0.4040626788767221,
+              "trading_costs": -0.9140324229775099,
+              "note_payments": -1004.6389927901878
+            },
+            "maximum_ledger_gap": 1.1937117960769683e-12
+          }
+        },
+        "20261209": {
+          "unhedged": {
+            "mean_pnl": 7.369442496713422,
+            "pnl_std": 60.26210395554057,
+            "pnl_05_quantile": -19.26489992547522,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 0.0,
+              "financing": 5.802693653500544,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1006.6658616513831
+            },
+            "maximum_ledger_gap": 2.3447910280083306e-13
+          },
+          "daily": {
+            "mean_pnl": 9.25864594127476,
+            "pnl_std": 19.99868007805745,
+            "pnl_05_quantile": -10.546101259753499,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 5.002953312015678,
+              "financing": 4.407158092413013,
+              "dividends": 0.4642297836970571,
+              "trading_costs": -2.1824440900637274,
+              "note_payments": -1006.6658616513831
+            },
+            "maximum_ledger_gap": 1.3784529073745944e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 8.206472081998923,
+            "pnl_std": 30.41454826641549,
+            "pnl_05_quantile": -17.654575229992446,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 2.71996666858222,
+              "financing": 4.406561177014668,
+              "dividends": 0.46279186295778596,
+              "trading_costs": -0.9495964697685166,
+              "note_payments": -1006.6658616513831
+            },
+            "maximum_ledger_gap": 1.6200374375330284e-12
+          }
+        },
+        "20261210": {
+          "unhedged": {
+            "mean_pnl": 9.353108733523634,
+            "pnl_std": 63.01154640727084,
+            "pnl_05_quantile": -19.26489992547522,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 0.0,
+              "financing": 5.81183524129758,
+              "dividends": 0.0,
+              "trading_costs": 0.0,
+              "note_payments": -1004.6913370023699
+            },
+            "maximum_ledger_gap": 2.3447910280083306e-13
+          },
+          "daily": {
+            "mean_pnl": 11.341656497079299,
+            "pnl_std": 26.9289265001391,
+            "pnl_05_quantile": -10.283029911006423,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 5.48389346588396,
+              "financing": 4.2903365351564515,
+              "dividends": 0.5065991636063165,
+              "trading_costs": -2.48044615979336,
+              "note_payments": -1004.6913370023699
+            },
+            "maximum_ledger_gap": 1.6200374375330284e-12
+          },
+          "every_5_days": {
+            "mean_pnl": 12.941264951377184,
+            "pnl_std": 36.50667603464441,
+            "pnl_05_quantile": -26.099442070115586,
+            "mean_attribution": {
+              "premium": 1008.2326104945955,
+              "stock_moves": 5.6180919529513815,
+              "financing": 4.3403497750816555,
+              "dividends": 0.494073912849342,
+              "trading_costs": -1.0525241817310937,
+              "note_payments": -1004.6913370023699
+            },
+            "maximum_ledger_gap": 1.0871303857129533e-12
+          }
+        }
+      }
+    }
+  }
+}
