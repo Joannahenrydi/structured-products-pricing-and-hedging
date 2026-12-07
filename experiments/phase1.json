@@ -1,0 +1,9 @@
+{
+  "data": "synthetic",
+  "option": {"spot": 100, "strike": 100, "maturity": 1, "rate": 0.04, "dividend": 0.02, "volatility": 0.30},
+  "seed": 20261207,
+  "replications": 32,
+  "path_counts": [1024, 4096, 16384],
+  "time_steps": [1, 2, 4, 8, 16, 32],
+  "grid_paths": 16384
+}
