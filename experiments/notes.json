@@ -1,0 +1,12 @@
+{
+  "seed": 20261207,
+  "market": {"spot": 100, "rate": 0.03, "dividend": 0.01, "volatility": 0.25},
+  "terms": {"notional": 1000, "strike": 100, "knock_in": 80, "knock_out": 105,
+            "annual_coupon": 0.14, "maturity": 63, "observations": [21, 42, 63]},
+  "pricing_paths": 16384,
+  "hedge_pricing_paths": 512,
+  "realized_paths": 64,
+  "physical_price_drift": 0.04,
+  "physical_volatility": 0.30,
+  "cost_bps": 5
+}

@@ -16,3 +16,9 @@ def terminal_spot(option, normals, scheme="exact"):
     if scheme == "euler":
         return option.spot * np.prod(1 + drift * dt + diffusion * normals, axis=1)
     raise ValueError("Expected exact or euler")
+
+
+def spot_paths(spot, drift, volatility, dt, normals):
+    """Exact GBM paths excluding the current spot, with arithmetic price drift."""
+    increments = (drift - volatility**2 / 2) * dt + volatility * np.sqrt(dt) * normals
+    return spot * np.exp(np.cumsum(increments, axis=-1))

@@ -2,12 +2,13 @@
 
 ## Executive Summary
 
-Phase 1 benchmarked European call and put Monte Carlo prices against Black–Scholes.
+The engine prices configurable single-name Snowballs and FCNs under risk-neutral GBM, estimates Greeks and simulates issuer-side Delta hedging. Phase 1 retains the European Monte Carlo benchmark against Black–Scholes.
 
 ## Key Findings
 
 - At **16,384 payoff evaluations**, control variates reduced synthetic European call pricing RMSE by **61.84%**, from **0.19569** to **0.07467**, against Black–Scholes.
-- Phase 1 covered European vanilla benchmarks. Snowball and FCN valuation, Greeks and dynamic hedging remain under development.
+- On the 16,384-path synthetic note benchmark, the Snowball and FCN priced at **1,005.91** and **1,008.23** per 1,000 notional.
+- Across 64 shared synthetic realized paths, daily Delta hedging reduced P&L standard deviation from **78.63 to 26.54** for the Snowball and **68.22 to 22.63** for the FCN versus the funded unhedged liability. The experiment includes 5 bps one-way costs and a volatility mismatch.
 
 ## Research Figure
 
@@ -19,47 +20,59 @@ Regenerate from the repository root with `python -m pip install matplotlib==3.11
 
 ## Research Question
 
-How much sampling error can variance reduction remove at a fixed payoff-evaluation budget?
+How do daily knock-in, scheduled call and coupon terms affect value and sensitivities? How much does Delta hedging change issuer P&L under a different realized volatility and explicit costs?
 
 ## Mathematical Framework
 
-Under risk-neutral GBM, price equals the expected discounted terminal payoff. The control variate is discounted terminal spot.
+Under risk-neutral GBM, price equals the expected sum of discounted path-dependent cashflows. The [contract and model specification](docs/note-conventions.md) defines barriers, coupon schedules, redemption, Greeks and hedge accounting.
 
 ## Data & Assumptions
 
-One-year synthetic options use flat rates, dividends and volatility. Configuration and seed are tracked in the repository.
+Experiments use synthetic inputs, flat rates, continuous dividend yield and constant volatility. The note experiment uses 63 observation days with KO and FCN coupons on days 21, 42 and 63. Its seed and terms are in [the versioned configuration](experiments/notes.json).
 
 ## Model Architecture
 
-Separate vanilla pricing, GBM simulation and Monte Carlo estimation modules.
+`qquant.notes` handles contract events, `qquant.note_pricing` handles conditional valuation and Greeks, and `qquant.hedging` maintains the self-financing hedge ledger. The vanilla pricing and GBM benchmark modules remain available.
 
 ## Experimental Design
 
-Compare plain, antithetic and control-variate estimators across sample sizes. Couple Euler and exact simulations on shared Brownian increments.
+Price each note on 16,384 risk-neutral paths. Reuse normal draws across Greek bumps. Evaluate unhedged, daily and five-day policies on 64 common realized paths, with 512 inner valuation paths per hedge decision.
 
 ## Results
 
-At 16,384 payoff evaluations, the synthetic call RMSE fell 61.84%, from 0.19569 to 0.07467.
+| Synthetic result per 1,000 notional | Snowball | FCN |
+| --- | ---: | ---: |
+| Price (95% MC interval) | 1,005.91 (1,004.99–1,006.83) | 1,008.23 (1,007.44–1,009.03) |
+| Delta (shares) | 2.0197 | 1.5981 |
+| Gamma (shares per spot unit) | −0.5349 | −0.4755 |
+| Vega (cash per volatility point) | −2.7442 | −2.3621 |
+| Rho (cash per 100 bp) | −1.4119 | −1.5050 |
+| Theta (cash for one unchanged-spot day) | 0.4489 | 0.4027 |
+| Unhedged P&L standard deviation | 78.63 | 68.22 |
+| Daily hedge P&L standard deviation | 26.54 | 22.63 |
+| Five-day hedge P&L standard deviation | 31.02 | 25.92 |
+
+The [full synthetic results](results/notes.json) include mean P&L, empirical 5% P&L quantiles, bump comparisons and ledger attribution.
 
 ## Validation
 
-Tests cover analytical prices, dividend parity, deterministic limits, antithetic standard errors and exact-grid invariance.
+Tests cover barrier equality, early termination, coupons, conditional KI state, deterministic discounted cashflows, a bond-minus-put analytical benchmark and hedge reconciliation. The Phase 1 analytical and convergence checks also remain in the test suite.
 
 ## Failure Analysis
 
-Observed confidence interval coverage ranged from 84.4% to 100% across reported settings with 32 replications each. Euler bias changed sign across coarse grids.
+Halving the spot bump from 1% to 0.5% moved Snowball Gamma from −0.5349 to −0.3507 and FCN Gamma from −0.4755 to −0.3503. Five-day hedges had worse empirical 5% P&L quantiles than the unhedged policies in this 64-path run despite lower standard deviation.
 
 ## Reproducibility
 
-See [Reproduce](#reproduce) and the [recorded results](results/phase1.csv).
+See [Reproduce](#reproduce) for the note and original vanilla experiments.
 
 ## Limitations
 
-The benchmark assumes constant-parameter GBM and European exercise.
+The structured benchmark assumes single-name GBM, discrete monitoring, flat funding, simplified cash dividends and synthetic market inputs.
 
 ## Research Status
 
-**Phase 1 validated.** See [Under Development](#under-development) for the Snowball and FCN roadmap.
+**Single-name GBM pricing, Greeks and spot hedging implemented and tested.** See [Under Development](#under-development) for the remaining roadmap.
 
 ## Detailed Research Notes
 
@@ -86,6 +99,7 @@ source .venv/bin/activate
 python -m pip install -e .
 python -m unittest discover -s tests -v
 python -m experiments.phase1
+python -m experiments.notes
 ```
 
 ### Methodology
@@ -133,11 +147,7 @@ environment.
 
 ### Under Development
 
-Phase 1 covers European vanilla pricing and Monte Carlo benchmarks under
-constant-parameter GBM. The following project goals are pending:
-
-- Configurable Snowball and FCN contracts, payoffs, and barrier monitoring
-- Greeks and sensitivity analysis
 - Heston pricing and implied-volatility calibration
-- Dynamic hedging and PnL attribution
-- Independent structured-product model validation and stress testing
+- Intraday barrier corrections and multi-name structures
+- Delta–Vega hedging and empirical hedge validation
+- Independent model validation over broader market and stress scenarios
