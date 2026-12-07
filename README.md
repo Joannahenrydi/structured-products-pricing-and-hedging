@@ -9,6 +9,14 @@ Phase 1 benchmarked European call and put Monte Carlo prices against Black–Sch
 - At **16,384 payoff evaluations**, control variates reduced synthetic European call pricing RMSE by **61.84%**, from **0.19569** to **0.07467**, against Black–Scholes.
 - Phase 1 covered European vanilla benchmarks. Snowball and FCN valuation, Greeks and dynamic hedging remain under development.
 
+## Research Figure
+
+![RMSE against Black–Scholes across 32 replications per setting. At 16,384 payoff evaluations, the call control variate reduced RMSE by 61.84%. The path budget includes its independent pilot.](figures/research.svg)
+
+RMSE against Black–Scholes across 32 replications per setting. At 16,384 payoff evaluations, the call control variate reduced RMSE by 61.84%. The path budget includes its independent pilot.
+
+Regenerate from the repository root with `python -m pip install matplotlib==3.11.2` and `python plot_research.py`.
+
 ## Research Question
 
 How much sampling error can variance reduction remove at a fixed payoff-evaluation budget?
