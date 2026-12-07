@@ -4,6 +4,11 @@
 
 Phase 1 benchmarked European call and put Monte Carlo prices against Black–Scholes.
 
+## Key Findings
+
+- At **16,384 payoff evaluations**, control variates reduced synthetic European call pricing RMSE by **61.84%**, from **0.19569** to **0.07467**, against Black–Scholes.
+- Phase 1 covered European vanilla benchmarks. Snowball and FCN valuation, Greeks and dynamic hedging remain under development.
+
 ## Research Question
 
 How much sampling error can variance reduction remove at a fixed payoff-evaluation budget?
