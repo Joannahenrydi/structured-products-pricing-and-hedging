@@ -1,10 +1,60 @@
 # Q-Quant Research | Structured Products Pricing and Hedging
 
+## Executive Summary
+
+Phase 1 benchmarked European call and put Monte Carlo prices against Black–Scholes.
+
+## Research Question
+
+How much sampling error can variance reduction remove at a fixed payoff-evaluation budget?
+
+## Mathematical Framework
+
+Under risk-neutral GBM, price equals the expected discounted terminal payoff. The control variate is discounted terminal spot.
+
+## Data & Assumptions
+
+One-year synthetic options use flat rates, dividends and volatility. Configuration and seed are tracked in the repository.
+
+## Model Architecture
+
+Separate vanilla pricing, GBM simulation and Monte Carlo estimation modules.
+
+## Experimental Design
+
+Compare plain, antithetic and control-variate estimators across sample sizes. Couple Euler and exact simulations on shared Brownian increments.
+
+## Results
+
+At 16,384 payoff evaluations, the synthetic call RMSE fell 61.84%, from 0.19569 to 0.07467.
+
+## Validation
+
+Tests cover analytical prices, dividend parity, deterministic limits, antithetic standard errors and exact-grid invariance.
+
+## Failure Analysis
+
+Observed confidence interval coverage ranged from 84.4% to 100% across reported settings with 32 replications each. Euler bias changed sign across coarse grids.
+
+## Reproducibility
+
+See [Reproduce](#reproduce) and the [recorded results](results/phase1.csv).
+
+## Limitations
+
+The benchmark assumes constant-parameter GBM and European exercise.
+
+## Research Status
+
+**Phase 1 validated.** See [Under Development](#under-development) for the Snowball and FCN roadmap.
+
+## Detailed Research Notes
+
 A quantitative research project for risk-neutral valuation and hedge analysis of
 Snowballs and Fixed Coupon Notes (FCNs). Phase 1 establishes the European vanilla
 benchmark used to validate later pricing extensions.
 
-## Phase 1 baseline
+### Phase 1 baseline
 
 - `qquant/vanilla.py` defines the European contract inputs and Black–Scholes call and put prices.
 - `qquant/gbm.py` implements exact lognormal and Euler terminal simulation.
@@ -13,7 +63,7 @@ benchmark used to validate later pricing extensions.
   coupled time grids, antithetic standard errors, and benchmark agreement.
 - `experiments/phase1.json` records the synthetic assumptions and run settings.
 
-## Reproduce
+### Reproduce
 
 The recorded run used Python 3.13.3 and NumPy 2.5.3. Run from the repository root.
 
@@ -25,7 +75,7 @@ python -m unittest discover -s tests -v
 python -m experiments.phase1
 ```
 
-## Methodology
+### Methodology
 
 Under the risk-neutral measure, spot has drift `r − q` and diffusion coefficient
 `σS`. Exact steps multiply spot by
@@ -47,7 +97,7 @@ the same Brownian increments. The paired price difference estimates Euler
 discretization bias. Exact GBM gives the same terminal spot across these coupled
 grids, up to rounding. Euler can produce negative spots on coarse grids.
 
-## Verified synthetic results
+### Verified synthetic results
 
 The scenario uses spot and strike of 100, one year to expiry, a 4% rate, a 2%
 dividend yield, and 30% volatility. Black–Scholes prices are 12.567697 for the
@@ -68,7 +118,7 @@ to 100% across settings, with 32 replications per setting. The full
 suite passed and a second run reproduced the CSV byte for byte in the same
 environment.
 
-## Under Development
+### Under Development
 
 Phase 1 covers European vanilla pricing and Monte Carlo benchmarks under
 constant-parameter GBM. The following project goals are pending:
