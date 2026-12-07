@@ -86,6 +86,17 @@ class StructuredNoteTests(unittest.TestCase):
             else:
                 self.assertLess(result["trading_costs"], 0)
 
+    def test_rebalance_callback_records_live_targets_without_changing_pnl(self):
+        market = Market(100, .03, .01, .2)
+        normals = np.random.default_rng(4).standard_normal((128, 4))
+        spots = [95, 110, 55, 50]
+        baseline = hedge(self.fcn, market, spots, normals, 1000, rebalance=1)
+        recorded = []
+        result = hedge(self.fcn, market, spots, normals, 1000, rebalance=1,
+                       on_rebalance=lambda day, shares: recorded.append((day, shares)))
+        self.assertEqual(result, baseline)
+        self.assertEqual([day for day, _ in recorded], [0, 1])
+
     def test_invalid_schedule(self):
         with self.assertRaises(ValueError):
             replace(self.snowball, observations=(2, 2, 4))

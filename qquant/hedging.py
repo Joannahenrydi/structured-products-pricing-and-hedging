@@ -8,11 +8,12 @@ import numpy as np
 from .note_pricing import delta
 
 
-def hedge(note, market, realized, hedge_normals, premium, *, rebalance=1, cost_bps=0):
+def hedge(note, market, realized, hedge_normals, premium, *, rebalance=1, cost_bps=0, on_rebalance=None):
     """Return terminal P&L and cash-ledger attribution for a single realized path.
 
     Set rebalance=None for an unhedged funded liability. The caller supplies
     independent physical-measure paths and risk-neutral pricing normals.
+    An optional callback receives (day, target shares) on live hedge decisions.
     """
     realized = np.asarray(realized, dtype=float)
     if realized.shape != (note.maturity,) or not np.isfinite(realized).all() or np.any(realized <= 0):
@@ -39,8 +40,14 @@ def hedge(note, market, realized, hedge_normals, premium, *, rebalance=1, cost_b
         ledger["trading_costs"] -= cost
         shares = target
 
+    def rebalance_at(day, spot, current, knocked_in):
+        target = delta(note, current, hedge_normals[:, day:], day=day, knocked_in=knocked_in)
+        trade(target, spot)
+        if on_rebalance is not None:
+            on_rebalance(day, target)
+
     if rebalance is not None:
-        trade(delta(note, market, hedge_normals), previous)
+        rebalance_at(0, previous, market, knocked_in)
 
     for day, spot in enumerate(realized, 1):
         interest = cash * rates[0]
@@ -57,8 +64,7 @@ def hedge(note, market, realized, hedge_normals, premium, *, rebalance=1, cost_b
             break
         if rebalance is not None and day % rebalance == 0:
             current = replace(market, spot=float(spot))
-            trade(delta(note, current, hedge_normals[:, day:], day=day,
-                        knocked_in=knocked_in), spot)
+            rebalance_at(day, spot, current, knocked_in)
         previous = spot
     return {"pnl": float(cash), "exit_day": day,
             **{name: float(value) for name, value in ledger.items()}}

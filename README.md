@@ -40,9 +40,15 @@ Experiments use synthetic inputs, flat rates, continuous dividend yield and cons
 
 ## Experimental Design
 
-Price each note on 16,384 risk-neutral paths. Reuse normal draws across Greek bumps. Evaluate unhedged, daily and five-day policies on 64 common realized paths, with 512 inner valuation paths per hedge decision.
+**Initial Benchmark (64 paths).** Price each note on 16,384 risk-neutral paths and reuse normal draws across Greek bumps. Evaluate unhedged, daily and five-day policies on 64 common realized paths with 512 inner valuation paths per hedge decision.
+
+**Extended Validation (1,024 paths).** Compare the same policies on 1,024 paired realized paths from four seeds with a fixed independent 512-path inner valuation bank. Estimate uncertainty with paired resampling of realized paths.
+
+**Inner Monte Carlo Robustness (96 fixed outer paths).** Use a fixed stratified subset of the extended study. Cross three inner seeds with nested sample sizes of 128, 512 and 1,024, keeping outer paths and initial premiums fixed.
 
 ## Results
+
+### Initial Benchmark (64 paths)
 
 | Synthetic result per 1,000 notional | Snowball | FCN |
 | --- | ---: | ---: |
@@ -57,6 +63,20 @@ Price each note on 16,384 risk-neutral paths. Reuse normal draws across Greek bu
 | Five-day hedge P&L standard deviation | 31.02 | 25.92 |
 
 The [full synthetic results](results/notes.json) include mean P&L, empirical 5% P&L quantiles, bump comparisons and ledger attribution.
+
+### Extended Validation (1,024 paths)
+
+| Policy | Snowball P&L SD | Snowball P&L 5th percentile | FCN P&L SD | FCN P&L 5th percentile |
+| --- | ---: | ---: | ---: | ---: |
+| Unhedged | 73.37 | −21.52 | 63.02 | −19.26 |
+| Daily | 26.24 | −11.67 | 22.51 | −10.41 |
+| Every five days | 37.54 | −21.27 | 32.11 | −19.15 |
+
+The [extended results](results/hedge_validation.json) include per-seed attribution and paired bootstrap intervals conditional on one inner bank.
+
+### Inner Monte Carlo Robustness (96 fixed outer paths)
+
+See the [inner Monte Carlo study](docs/inner-mc-robustness.md) for Greeks, matched hedge positions and P&L distributions across nine inner settings. Across all nine settings, daily hedging improved the empirical 5th percentile versus unhedged for both products. With 128 inner draws, the five-day hedge's tail improvement changed sign across seeds. Near-KO Gamma also changed sign across 1,024-path banks.
 
 ## Validation
 

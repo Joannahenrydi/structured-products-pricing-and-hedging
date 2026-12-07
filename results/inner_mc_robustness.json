@@ -1,0 +1,2943 @@
+{
+  "data": "synthetic_fixed_outer_paths",
+  "outer_seeds": [
+    20261207,
+    20261208,
+    20261209,
+    20261210
+  ],
+  "outer_paths_per_seed": 24,
+  "outer_paths_total": 96,
+  "inner_seeds": [
+    20261212,
+    20261214,
+    20261215
+  ],
+  "inner_path_counts": [
+    128,
+    512,
+    1024
+  ],
+  "reference": {
+    "seed": 20261212,
+    "paths": 1024
+  },
+  "results": [
+    {
+      "product": "snowball",
+      "inner_seed": 20261212,
+      "inner_paths": 128,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": -0.7688925257431571,
+            "se": 0.42396239030811966,
+            "ci_low": -1.5998435415465622,
+            "ci_high": 0.06205849006024777
+          },
+          "gamma": {
+            "mean": -0.8105908643718545,
+            "se": 0.8080040013513035,
+            "ci_low": -2.394249606384619,
+            "ci_high": 0.7730678776409099
+          },
+          "vega_per_vol_point": {
+            "mean": -0.5893285427702413,
+            "se": 0.3016138542505882,
+            "ci_low": -1.1804808343396909,
+            "ci_high": 0.0018237487992083246
+          },
+          "rho_per_100bp": {
+            "mean": -1.9406466170812386,
+            "se": 0.07327169695720093,
+            "ci_low": -2.0842565042034815,
+            "ci_high": -1.7970367299589958
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -3.4491868020647987,
+            "se": 0.3267499205357465,
+            "ci_low": -4.089604878266169,
+            "ci_high": -2.8087687258634286
+          },
+          "gamma": {
+            "mean": 0.5124272446918481,
+            "se": 0.8317123624916407,
+            "ci_low": -1.117699031288445,
+            "ci_high": 2.1425535206721413
+          },
+          "vega_per_vol_point": {
+            "mean": -0.8564872119988305,
+            "se": 0.8564872119988303,
+            "ci_low": -2.5351713007356134,
+            "ci_high": 0.8221968767379526
+          },
+          "rho_per_100bp": {
+            "mean": -0.601615909726041,
+            "se": 0.06047886897330797,
+            "ci_low": -0.7201523147394382,
+            "ci_high": -0.4830795047126437
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 20.197930826390163,
+            "se": 2.7231403194069737,
+            "ci_low": 14.860673875503743,
+            "ci_high": 25.535187777276583
+          },
+          "gamma": {
+            "mean": 1.8534534697547578,
+            "se": 7.45409837236199,
+            "ci_low": -12.756310877292979,
+            "ci_high": 16.463217816802494
+          },
+          "vega_per_vol_point": {
+            "mean": -0.31102783319974847,
+            "se": 0.23454607547075515,
+            "ci_low": -0.7707296938376293,
+            "ci_high": 0.14867402743813235
+          },
+          "rho_per_100bp": {
+            "mean": -0.19217777398320646,
+            "se": 0.048661972162103495,
+            "ci_low": -0.2875534868376174,
+            "ci_high": -0.09680206112879552
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 11.360894832432578,
+          "pnl_std": 26.82184953559362,
+          "pnl_05_quantile": -15.63817897865719,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 7.1412485127435845,
+            "financing": 4.391859565895591,
+            "dividends": 0.5094494038427189,
+            "trading_costs": -3.3781503197955076,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.1084466677857563e-12,
+          "pnl_05_quantile_minus_unhedged": 5.883118797549702,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -146.70018706100754,
+          "versus_reference": {
+            "paired_pnl_rmse": 13.229184480326387,
+            "paired_pnl_difference_mean": -4.171222799062121,
+            "pathwise_pnl_difference_05_quantile": -21.692834246421867,
+            "pnl_05_quantile_difference": -9.826099454396665,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 1.3558156461354833,
+            "position_max_abs_difference_shares": 9.572493595017434
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 19.045707795871266,
+          "pnl_std": 41.837181894978976,
+          "pnl_05_quantile": -24.022599798139016,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 12.730443343936173,
+            "financing": 4.490998314503028,
+            "dividends": 0.4863548369049136,
+            "trading_costs": -1.358576369219006,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.1155520951433573e-12,
+          "pnl_05_quantile_minus_unhedged": -2.5013020219321227,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -145.19173968223845,
+          "versus_reference": {
+            "paired_pnl_rmse": 15.561269440359581,
+            "paired_pnl_difference_mean": -0.8945814357855962,
+            "pathwise_pnl_difference_05_quantile": -26.463133384261077,
+            "pnl_05_quantile_difference": -5.494740383448558,
+            "position_comparisons": 996,
+            "position_rmse_shares": 1.5240987122850005,
+            "position_max_abs_difference_shares": 9.572493595017434
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261212,
+      "inner_paths": 128,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": -0.9108223411049297,
+            "se": 0.33979424202068603,
+            "ci_low": -1.5768068176195427,
+            "ci_high": -0.24483786459031676
+          },
+          "gamma": {
+            "mean": -0.5398775096335511,
+            "se": 0.6371241940501747,
+            "ci_low": -1.7886179836509677,
+            "ci_high": 0.7088629643838655
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4539712985805333,
+            "se": 0.19322490586759108,
+            "ci_low": -0.8326851549971436,
+            "ci_high": -0.07525744216392305
+          },
+          "rho_per_100bp": {
+            "mean": -1.9241225885938906,
+            "se": 0.07175159089662299,
+            "ci_low": -2.0647531225847198,
+            "ci_high": -1.7834920546030615
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -3.464659885118808,
+            "se": 0.32829539854036416,
+            "ci_low": -4.108107042548127,
+            "ci_high": -2.8212127276894887
+          },
+          "gamma": {
+            "mean": 0.5163374535759018,
+            "se": 0.8355363752942684,
+            "ci_low": -1.1212837497739614,
+            "ci_high": 2.1539586569257647
+          },
+          "vega_per_vol_point": {
+            "mean": -0.7204665435098351,
+            "se": 0.7204665435098351,
+            "ci_low": -2.1325550208551327,
+            "ci_high": 0.6916219338354627
+          },
+          "rho_per_100bp": {
+            "mean": -0.5933033926915332,
+            "se": 0.059501951039852806,
+            "ci_low": -0.7099250737395071,
+            "ci_high": -0.4766817116435593
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 17.480913727983253,
+            "se": 2.1344167333137,
+            "ci_low": 13.297533802688884,
+            "ci_high": 21.664293653277625
+          },
+          "gamma": {
+            "mean": 1.8534534697547564,
+            "se": 5.843835684912347,
+            "ci_low": -9.600254004243087,
+            "ci_high": 13.3071609437526
+          },
+          "vega_per_vol_point": {
+            "mean": -0.3110278331997445,
+            "se": 0.23454607547075546,
+            "ci_low": -0.7707296938376259,
+            "ci_high": 0.14867402743813696
+          },
+          "rho_per_100bp": {
+            "mean": -0.21610622207165697,
+            "se": 0.04701639822426452,
+            "ci_low": -0.30825666927400586,
+            "ci_high": -0.1239557748693081
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 9.845994064221953,
+          "pnl_std": 23.121264765501945,
+          "pnl_05_quantile": -14.016353211493723,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 6.709834988134284,
+            "financing": 4.591472926298754,
+            "dividends": 0.42950681945337804,
+            "trading_costs": -2.897457248533385,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.3002932064409833e-12,
+          "pnl_05_quantile_minus_unhedged": 5.248546713981497,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -118.52593435038625,
+          "versus_reference": {
+            "paired_pnl_rmse": 11.16167234493629,
+            "paired_pnl_difference_mean": -3.5311851157576757,
+            "pathwise_pnl_difference_05_quantile": -18.931626478737392,
+            "pnl_05_quantile_difference": -8.82062945384925,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 1.1454641500943765,
+            "position_max_abs_difference_shares": 8.120436627005567
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 16.612125577126125,
+          "pnl_std": 35.918701807233774,
+          "pnl_05_quantile": -21.906654590182768,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 11.696188755664387,
+            "financing": 4.686272442861862,
+            "dividends": 0.40667365604483113,
+            "trading_costs": -1.1896458563139312,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 7.851497230149107e-13,
+          "pnl_05_quantile_minus_unhedged": -2.6417546647075483,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -114.06250105184003,
+          "versus_reference": {
+            "paired_pnl_rmse": 13.35028029459789,
+            "paired_pnl_difference_mean": -0.6783245961813131,
+            "pathwise_pnl_difference_05_quantile": -22.396730723052578,
+            "pnl_05_quantile_difference": -5.964449936731398,
+            "position_comparisons": 996,
+            "position_rmse_shares": 1.3013492932979216,
+            "position_max_abs_difference_shares": 8.120436627005567
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261212,
+      "inner_paths": 512,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.063898601001764,
+            "se": 0.5978072662424285,
+            "ci_low": -0.10778211052971098,
+            "ci_high": 2.235579312533239
+          },
+          "gamma": {
+            "mean": -1.1408301672443728,
+            "se": 1.1583641529731308,
+            "ci_low": -3.4111821880538926,
+            "ci_high": 1.129521853565147
+          },
+          "vega_per_vol_point": {
+            "mean": -2.187555641027223,
+            "se": 0.5807611729176834,
+            "ci_low": -3.3258266235650895,
+            "ci_high": -1.0492846584893563
+          },
+          "rho_per_100bp": {
+            "mean": -1.8480977517983632,
+            "se": 0.03800050376556262,
+            "ci_low": -1.9225773705732425,
+            "ci_high": -1.773618133023484
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.951431395148245,
+            "se": 0.3547504250354448,
+            "ci_low": -3.6467294517179742,
+            "ci_high": -2.256133338578516
+          },
+          "gamma": {
+            "mean": 1.1864219890927115,
+            "se": 0.6798073206577054,
+            "ci_low": -0.1459758758230265,
+            "ci_high": 2.5188198540084494
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4930417525304517,
+            "se": 0.32382924351593106,
+            "ci_low": -1.1277354069625098,
+            "ci_high": 0.1416519019016066
+          },
+          "rho_per_100bp": {
+            "mean": -0.6789204434827334,
+            "se": 0.03266323115041618,
+            "ci_low": -0.7429392001562541,
+            "ci_high": -0.6149016868092126
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 17.418633473494253,
+            "se": 1.1983295469154436,
+            "ci_low": 15.069950719929848,
+            "ci_high": 19.767316227058657
+          },
+          "gamma": {
+            "mean": 2.595635186844807,
+            "se": 3.212057255352871,
+            "ci_low": -3.6998813499272227,
+            "ci_high": 8.891151723616836
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4222949768991582,
+            "se": 0.1254072561772777,
+            "ci_low": -0.6680886824066039,
+            "ci_high": -0.17650127139171246
+          },
+          "rho_per_100bp": {
+            "mean": -0.1667101112200553,
+            "se": 0.022636480467101306,
+            "ci_low": -0.21107679767231707,
+            "ci_high": -0.12234342476779354
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 15.654159129833099,
+          "pnl_std": 27.611106665576017,
+          "pnl_05_quantile": -8.527344255626446,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 10.884527027884983,
+            "financing": 4.283762780848671,
+            "dividends": 0.5484506591387656,
+            "trading_costs": -2.7590690077855657,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.1945999744966684e-12,
+          "pnl_05_quantile_minus_unhedged": 12.993953520580448,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -152.13907689086375,
+          "versus_reference": {
+            "paired_pnl_rmse": 5.9925739120817045,
+            "paired_pnl_difference_mean": 0.12204149833840343,
+            "pathwise_pnl_difference_05_quantile": -9.398553046234412,
+            "pnl_05_quantile_difference": -2.71526473136592,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.5602042765760891,
+            "position_max_abs_difference_shares": 4.202889929139111
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 19.43217220874205,
+          "pnl_std": 37.78520792075854,
+          "pnl_05_quantile": -18.564371030375014,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 13.17179590224057,
+            "financing": 4.265920750809927,
+            "dividends": 0.5581935376482817,
+            "trading_costs": -1.2602256517029808,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.0373923942097463e-12,
+          "pnl_05_quantile_minus_unhedged": 2.956926745831879,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -154.91344688477966,
+          "versus_reference": {
+            "paired_pnl_rmse": 5.38512019457277,
+            "paired_pnl_difference_mean": -0.5081170229148118,
+            "pathwise_pnl_difference_05_quantile": -7.231604058705573,
+            "pnl_05_quantile_difference": -0.03651161568455663,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.486080907131225,
+            "position_max_abs_difference_shares": 3.292521685782658
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261212,
+      "inner_paths": 512,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 0.7198394076006435,
+            "se": 0.499425561227015,
+            "ci_low": -0.2590167053629826,
+            "ci_high": 1.6986955205642695
+          },
+          "gamma": {
+            "mean": -0.8693225547898213,
+            "se": 0.9588234114856843,
+            "ci_low": -2.748581908835539,
+            "ci_high": 1.0099367992558965
+          },
+          "vega_per_vol_point": {
+            "mean": -1.848935802212797,
+            "se": 0.4811156543522757,
+            "ci_low": -2.791905157141653,
+            "ci_high": -0.9059664472839414
+          },
+          "rho_per_100bp": {
+            "mean": -1.8336619456739722,
+            "se": 0.03718376583003474,
+            "ci_low": -1.9065407875104095,
+            "ci_high": -1.760783103837535
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -3.0315142284330205,
+            "se": 0.3151414581465093,
+            "ci_low": -3.6491801364355987,
+            "ci_high": -2.4138483204304424
+          },
+          "gamma": {
+            "mean": 1.0651065668261328,
+            "se": 0.6137065574067782,
+            "ci_low": -0.13773618276718236,
+            "ci_high": 2.2679493164194477
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4250314182859538,
+            "se": 0.27607383203171587,
+            "ci_low": -0.9661261861420624,
+            "ci_high": 0.11606334957015474
+          },
+          "rho_per_100bp": {
+            "mean": -0.6692214555542664,
+            "se": 0.03211647096479932,
+            "ci_low": -0.7321685819557977,
+            "ci_high": -0.606274329152735
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 15.211057081038634,
+            "se": 0.9439036883405588,
+            "ci_low": 13.36103984701667,
+            "ci_high": 17.061074315060598
+          },
+          "gamma": {
+            "mean": 1.7476273533844717,
+            "se": 2.525883838756963,
+            "ci_low": -3.2030139997108167,
+            "ci_high": 6.69826870647976
+          },
+          "vega_per_vol_point": {
+            "mean": -0.45630014402140573,
+            "se": 0.12045703933097164,
+            "ci_low": -0.6923916027944284,
+            "ci_high": -0.22020868524838305
+          },
+          "rho_per_100bp": {
+            "mean": -0.19195278693188822,
+            "se": 0.021930624926170934,
+            "ci_low": -0.23493602194563845,
+            "ci_high": -0.148969551918138
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 13.471675312536094,
+          "pnl_std": 23.63407767300353,
+          "pnl_05_quantile": -7.611614661334045,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 9.867240615197515,
+            "financing": 4.492189862811591,
+            "dividends": 0.4650041939145562,
+            "trading_costs": -2.3653959382565763,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.304734098539484e-12,
+          "pnl_05_quantile_minus_unhedged": 11.653285264141175,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -129.67207726922643,
+          "versus_reference": {
+            "paired_pnl_rmse": 5.0123785200232795,
+            "paired_pnl_difference_mean": 0.09449613255646823,
+            "pathwise_pnl_difference_05_quantile": -7.7753955539269555,
+            "pnl_05_quantile_difference": -2.415890903689572,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.46966493574417956,
+            "position_max_abs_difference_shares": 3.55312587859596
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 16.869705613702475,
+          "pnl_std": 32.2120186305614,
+          "pnl_05_quantile": -16.90613794248884,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 11.983166508545963,
+            "financing": 4.4864382491081605,
+            "dividends": 0.47028191087541793,
+            "trading_costs": -1.082817633695995,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.1937117960769683e-12,
+          "pnl_05_quantile_minus_unhedged": 2.3587619829863797,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -131.40180838039598,
+          "versus_reference": {
+            "paired_pnl_rmse": 4.4683584146441095,
+            "paired_pnl_difference_mean": -0.42074455960496165,
+            "pathwise_pnl_difference_05_quantile": -6.06155444171452,
+            "pnl_05_quantile_difference": -0.9639332890374703,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.40743558009894554,
+            "position_max_abs_difference_shares": 2.7111974838750097
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261212,
+      "inner_paths": 1024,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.34768408329193,
+            "se": 0.44998593041346263,
+            "ci_low": 0.4657278661318205,
+            "ci_high": 2.229640300452039
+          },
+          "gamma": {
+            "mean": -0.9680578781854365,
+            "se": 0.8687476686963239,
+            "ci_low": -2.6707720204833194,
+            "ci_high": 0.7346562641124463
+          },
+          "vega_per_vol_point": {
+            "mean": -2.43657265153944,
+            "se": 0.4366030523003741,
+            "ci_low": -3.2922989095884074,
+            "ci_high": -1.5808463934904728
+          },
+          "rho_per_100bp": {
+            "mean": -1.9052792948824844,
+            "se": 0.05182109991086018,
+            "ci_low": -2.0068467843470192,
+            "ci_high": -1.8037118054179495
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -3.1214510071457213,
+            "se": 0.1948430469577942,
+            "ci_low": -3.503336361821034,
+            "ci_high": -2.7395656524704086
+          },
+          "gamma": {
+            "mean": 0.6812901627839869,
+            "se": 0.3952226261907864,
+            "ci_low": -0.09333195042526987,
+            "ci_high": 1.4559122759932437
+          },
+          "vega_per_vol_point": {
+            "mean": -0.25129315449578954,
+            "se": 0.1623330652325466,
+            "ci_low": -0.5694601158515633,
+            "ci_high": 0.06687380685998423
+          },
+          "rho_per_100bp": {
+            "mean": -0.7427803532051158,
+            "se": 0.050366405520871876,
+            "ci_low": -0.8414966940567613,
+            "ci_high": -0.6440640123534703
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 18.8389334531373,
+            "se": 0.9081067745623066,
+            "ci_low": 17.059076880878393,
+            "ci_high": 20.61879002539621
+          },
+          "gamma": {
+            "mean": 4.3408042632010915,
+            "se": 2.446760230825124,
+            "ci_low": -0.4547576680209291,
+            "ci_high": 9.136366194423111
+          },
+          "vega_per_vol_point": {
+            "mean": -0.48350399232098135,
+            "se": 0.11967500755399152,
+            "ci_low": -0.7180626969763572,
+            "ci_high": -0.24894528766560553
+          },
+          "rho_per_100bp": {
+            "mean": 0.4765242693791921,
+            "se": 0.6493033795634583,
+            "ci_low": -0.7960869696052916,
+            "ci_high": 1.749135508363676
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 15.5321176314947,
+          "pnl_std": 27.09461176092483,
+          "pnl_05_quantile": -5.812079524260525,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 10.59979044397379,
+            "financing": 4.2539367774993835,
+            "dividends": 0.5574820897500546,
+            "trading_costs": -2.575579349474627,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.6645851363961128e-12,
+          "pnl_05_quantile_minus_unhedged": 15.709218251946368,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -155.2029737479829,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.0,
+            "position_max_abs_difference_shares": 0.0
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 19.94028923165686,
+          "pnl_std": 36.59892172499508,
+          "pnl_05_quantile": -18.527859414690457,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 13.682846376268678,
+            "financing": 4.249559379443131,
+            "dividends": 0.5637144446486686,
+            "trading_costs": -1.252318638449762,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.1084466677857563e-12,
+          "pnl_05_quantile_minus_unhedged": 2.9934383615164357,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -155.07206861087954,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.0,
+            "position_max_abs_difference_shares": 0.0
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261212,
+      "inner_paths": 1024,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 0.9868469750059787,
+            "se": 0.3774241890659042,
+            "ci_low": 0.24710915754259077,
+            "ci_high": 1.7265847924693667
+          },
+          "gamma": {
+            "mean": -0.7992580266910055,
+            "se": 0.7213238788986799,
+            "ci_low": -2.2130268505211106,
+            "ci_high": 0.6145107971390996
+          },
+          "vega_per_vol_point": {
+            "mean": -2.0809907342032323,
+            "se": 0.3631256718542654,
+            "ci_low": -2.792703972899483,
+            "ci_high": -1.3692774955069817
+          },
+          "rho_per_100bp": {
+            "mean": -1.8914287076998115,
+            "se": 0.05175196768522088,
+            "ci_low": -1.9928607004919223,
+            "ci_high": -1.7899967149077007
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -3.168769591463185,
+            "se": 0.1771653096674349,
+            "ci_low": -3.5160072177212336,
+            "ci_high": -2.821531965205136
+          },
+          "gamma": {
+            "mean": 0.6213013099512398,
+            "se": 0.36763979069332664,
+            "ci_low": -0.09925943909150436,
+            "ci_high": 1.3418620589939838
+          },
+          "vega_per_vol_point": {
+            "mean": -0.21725961428268614,
+            "se": 0.13849979545949379,
+            "ci_low": -0.4887142252494506,
+            "ci_high": 0.05419499668407829
+          },
+          "rho_per_100bp": {
+            "mean": -0.7330690987917876,
+            "se": 0.05043899430114261,
+            "ci_low": -0.8319277110384454,
+            "ci_high": -0.6342104865451298
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 16.29172992338082,
+            "se": 0.7146970742443604,
+            "ci_low": 14.890949398005764,
+            "ci_high": 17.69251044875588
+          },
+          "gamma": {
+            "mean": 2.9627915338280486,
+            "se": 1.9220941628898107,
+            "ci_low": -0.804443800330541,
+            "ci_high": 6.730026867986638
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4665014087598567,
+            "se": 0.1037577496895753,
+            "ci_low": -0.6698628612683406,
+            "ci_high": -0.26313995625137276
+          },
+          "rho_per_100bp": {
+            "mean": 0.2815357089061843,
+            "se": 0.47935646868661574,
+            "ci_low": -0.6579857054758589,
+            "ci_high": 1.2210571232882275
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 13.377179179979628,
+          "pnl_std": 23.20079771853728,
+          "pnl_05_quantile": -5.195723757644473,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 9.646494386103429,
+            "financing": 4.465113194797412,
+            "dividends": 0.4732340188913596,
+            "trading_costs": -2.220298998681511,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.0320633236915455e-12,
+          "pnl_05_quantile_minus_unhedged": 14.069176167830747,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -125.14041613777772,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.0,
+            "position_max_abs_difference_shares": 0.0
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 17.290450173307438,
+          "pnl_std": 31.192525042577063,
+          "pnl_05_quantile": -15.94220465345137,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 12.410790070219262,
+            "financing": 4.469678695059908,
+            "dividends": 0.47584885427944307,
+            "trading_costs": -1.0785040251200828,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 8.135714324453147e-13,
+          "pnl_05_quantile_minus_unhedged": 3.32269527202385,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -125.41932233287008,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.0,
+            "position_max_abs_difference_shares": 0.0
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261214,
+      "inner_paths": 128,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.2073937299470914,
+            "se": 1.215482681322101,
+            "ci_low": -1.1749085492763367,
+            "ci_high": 3.5896960091705195
+          },
+          "gamma": {
+            "mean": -0.509862213622351,
+            "se": 2.3344476638389633,
+            "ci_low": -5.08529555854026,
+            "ci_high": 4.065571131295558
+          },
+          "vega_per_vol_point": {
+            "mean": -1.3967968330770661,
+            "se": 0.8255403284722186,
+            "ci_low": -3.014826144667936,
+            "ci_high": 0.2212324785138038
+          },
+          "rho_per_100bp": {
+            "mean": -1.880102205876475,
+            "se": 0.07545237408622273,
+            "ci_low": -2.0279861416335105,
+            "ci_high": -1.7322182701194393
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.568001430865412,
+            "se": 0.8976605506019603,
+            "ci_low": -4.3273837803876,
+            "ci_high": -0.8086190813432237
+          },
+          "gamma": {
+            "mean": -3.0983602102552537,
+            "se": 1.7280631744995705,
+            "ci_low": -6.485301795284274,
+            "ci_high": 0.288581374773766
+          },
+          "vega_per_vol_point": {
+            "mean": -0.8554228086713316,
+            "se": 0.8554228086713315,
+            "ci_low": -2.5320207052211927,
+            "ci_high": 0.8211750878785293
+          },
+          "rho_per_100bp": {
+            "mean": -0.8161121258982318,
+            "se": 0.0648685723018359,
+            "ci_low": -0.9432521913383591,
+            "ci_high": -0.6889720604581044
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 19.227093544898853,
+            "se": 2.5007183235241106,
+            "ci_low": 14.325775695312348,
+            "ci_high": 24.128411394485358
+          },
+          "gamma": {
+            "mean": -2.1629535043539265,
+            "se": 6.9023946216489716,
+            "ci_low": -15.691398369868512,
+            "ci_high": 11.365491361160657
+          },
+          "vega_per_vol_point": {
+            "mean": -0.7570086061462997,
+            "se": 0.6404969246570552,
+            "ci_low": -2.012359510682758,
+            "ci_high": 0.4983422983901584
+          },
+          "rho_per_100bp": {
+            "mean": -0.19217777398321978,
+            "se": 0.04866197216210309,
+            "ci_low": -0.28755348683762993,
+            "ci_high": -0.09680206112880964
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 16.259526300470224,
+          "pnl_std": 36.50315022271604,
+          "pnl_05_quantile": -15.138890908440999,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 11.975492633126047,
+            "financing": 4.497728412392541,
+            "dividends": 0.47758352493718775,
+            "trading_costs": -3.3877659397317466,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.3944401189291966e-12,
+          "pnl_05_quantile_minus_unhedged": 6.382406867765894,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -148.61383468378222,
+          "versus_reference": {
+            "paired_pnl_rmse": 17.45188058476757,
+            "paired_pnl_difference_mean": 0.727408668975527,
+            "pathwise_pnl_difference_05_quantile": -25.17932306740974,
+            "pnl_05_quantile_difference": -9.326811384180473,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 1.5321759607563774,
+            "position_max_abs_difference_shares": 10.829331179016204
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 18.5543229863591,
+          "pnl_std": 45.647347724002195,
+          "pnl_05_quantile": -18.113378355972195,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 12.200137876073248,
+            "financing": 4.453554600792885,
+            "dividends": 0.4931976839349284,
+            "trading_costs": -1.289054844188062,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 9.805489753489383e-13,
+          "pnl_05_quantile_minus_unhedged": 3.4079194202346983,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -134.20960270698998,
+          "versus_reference": {
+            "paired_pnl_rmse": 22.076690632964162,
+            "paired_pnl_difference_mean": -1.3859662452977595,
+            "pathwise_pnl_difference_05_quantile": -39.83539979474634,
+            "pnl_05_quantile_difference": 0.4144810587182626,
+            "position_comparisons": 996,
+            "position_rmse_shares": 1.522983671120218,
+            "position_max_abs_difference_shares": 9.923661809961828
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261214,
+      "inner_paths": 128,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 0.9320340029920882,
+            "se": 1.0295166144902494,
+            "ci_low": -1.0857814828943524,
+            "ci_high": 2.9498494888785287
+          },
+          "gamma": {
+            "mean": -0.5109961387334163,
+            "se": 1.957440019213945,
+            "ci_low": -4.347508078290034,
+            "ci_high": 3.3255158008232018
+          },
+          "vega_per_vol_point": {
+            "mean": -1.2624594413026493,
+            "se": 0.6941033613123981,
+            "ci_low": -2.6228770310231044,
+            "ci_high": 0.09795814841780581
+          },
+          "rho_per_100bp": {
+            "mean": -1.865385208897159,
+            "se": 0.07378014064827544,
+            "ci_low": -2.0099916273420746,
+            "ci_high": -1.7207787904522434
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.712154386229065,
+            "se": 0.7782798837769749,
+            "ci_low": -4.237554928323913,
+            "ci_high": -1.1867538441342174
+          },
+          "gamma": {
+            "mean": -2.858001796172199,
+            "se": 1.5142132077131605,
+            "ci_low": -5.82580514820478,
+            "ci_high": 0.10980155586038176
+          },
+          "vega_per_vol_point": {
+            "mean": -0.7194021401823356,
+            "se": 0.7194021401823356,
+            "ci_low": -2.12940442534071,
+            "ci_high": 0.6906001449760386
+          },
+          "rho_per_100bp": {
+            "mean": -0.8042508407832605,
+            "se": 0.06378481692670801,
+            "ci_low": -0.9292667847200855,
+            "ci_high": -0.6792348968464355
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 16.679890015142377,
+            "se": 1.9105215959617436,
+            "ci_low": 12.935336495371477,
+            "ci_high": 20.424443534913276
+          },
+          "gamma": {
+            "mean": -1.7389495876237668,
+            "se": 5.312186948184138,
+            "ci_low": -12.150644685208132,
+            "ci_high": 8.672745509960599
+          },
+          "vega_per_vol_point": {
+            "mean": -0.620987937657302,
+            "se": 0.5182208255942674,
+            "ci_low": -1.6366820918606508,
+            "ci_high": 0.3947062165460469
+          },
+          "rho_per_100bp": {
+            "mean": -0.2161062220716703,
+            "se": 0.0470163982242641,
+            "ci_low": -0.30825666927401835,
+            "ci_high": -0.12395577486932224
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 13.965963423786741,
+          "pnl_std": 30.952365058339687,
+          "pnl_05_quantile": -12.838178611865828,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 10.759824295756973,
+            "financing": 4.673922421991031,
+            "dividends": 0.40473336877067645,
+            "trading_costs": -2.8851532416008205,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.1430856261540612e-12,
+          "pnl_05_quantile_minus_unhedged": 6.4267213136093915,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -122.10865418461813,
+          "versus_reference": {
+            "paired_pnl_rmse": 14.522878051519536,
+            "paired_pnl_difference_mean": 0.5887842438071141,
+            "pathwise_pnl_difference_05_quantile": -22.296462396574043,
+            "pnl_05_quantile_difference": -7.642454854221356,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 1.284717664630978,
+            "position_max_abs_difference_shares": 9.143820148141053
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 16.116364547596717,
+          "pnl_std": 38.371752514379665,
+          "pnl_05_quantile": -15.511055504388167,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 11.155761811174997,
+            "financing": 4.6413784922059085,
+            "dividends": 0.4164156312468647,
+            "trading_costs": -1.1098279659000114,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 7.65609797781508e-13,
+          "pnl_05_quantile_minus_unhedged": 3.7538444210870523,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -111.13149715292334,
+          "versus_reference": {
+            "paired_pnl_rmse": 18.365963840152794,
+            "paired_pnl_difference_mean": -1.1740856257107213,
+            "pathwise_pnl_difference_05_quantile": -33.813201283787265,
+            "pnl_05_quantile_difference": 0.43114914906320223,
+            "position_comparisons": 996,
+            "position_rmse_shares": 1.2765119171748058,
+            "position_max_abs_difference_shares": 8.413258447785378
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261214,
+      "inner_paths": 512,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.6588090323833826,
+            "se": 0.6852858090750157,
+            "ci_low": 0.3156735274799971,
+            "ci_high": 3.001944537286768
+          },
+          "gamma": {
+            "mean": -1.3958006681042043,
+            "se": 1.3303000302098478,
+            "ci_low": -4.0031408159479795,
+            "ci_high": 1.2115394797395713
+          },
+          "vega_per_vol_point": {
+            "mean": -2.146732394858502,
+            "se": 0.5501694373387295,
+            "ci_low": -3.2250446774370483,
+            "ci_high": -1.068420112279956
+          },
+          "rho_per_100bp": {
+            "mean": -2.0420509996994687,
+            "se": 0.13025342624562058,
+            "ci_low": -2.297343024003822,
+            "ci_high": -1.7867589753951152
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.0765212688774297,
+            "se": 0.5075297269122585,
+            "ci_low": -3.071261254708878,
+            "ci_high": -1.0817812830459814
+          },
+          "gamma": {
+            "mean": -0.5261684335442031,
+            "se": 0.953535441049639,
+            "ci_low": -2.39506355598396,
+            "ci_high": 1.3427266888955538
+          },
+          "vega_per_vol_point": {
+            "mean": -0.6940624645029865,
+            "se": 0.3907721813451345,
+            "ci_low": -1.459961866099584,
+            "ci_high": 0.07183693709361083
+          },
+          "rho_per_100bp": {
+            "mean": -0.6953528011882193,
+            "se": 0.031644187966855704,
+            "ci_low": -0.7573742699232705,
+            "ci_high": -0.6333313324531681
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 18.22200619461685,
+            "se": 1.234908761634865,
+            "ci_low": 15.801629497619622,
+            "ci_high": 20.642382891614076
+          },
+          "gamma": {
+            "mean": 2.099359330738816,
+            "se": 3.3404998286945196,
+            "ci_low": -4.447900023864483,
+            "ci_high": 8.646618685342114
+          },
+          "vega_per_vol_point": {
+            "mean": -0.5376347682538605,
+            "se": 0.1898703576597778,
+            "ci_low": -0.9097738309987535,
+            "ci_high": -0.16549570550896742
+          },
+          "rho_per_100bp": {
+            "mean": -0.19526137180593706,
+            "se": 0.024405524102814043,
+            "ci_low": -0.2430953200712755,
+            "ci_high": -0.14742742354059862
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 14.548207157552362,
+          "pnl_std": 27.762752584169586,
+          "pnl_05_quantile": -6.202356541073385,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 9.754465332055533,
+            "financing": 4.294514738034185,
+            "dividends": 0.5416784436090724,
+            "trading_costs": -2.738939025892627,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.3784529073745944e-12,
+          "pnl_05_quantile_minus_unhedged": 15.318941235133508,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -160.9948543272579,
+          "versus_reference": {
+            "paired_pnl_rmse": 11.06138831159253,
+            "paired_pnl_difference_mean": -0.983910473942335,
+            "pathwise_pnl_difference_05_quantile": -19.867512117825925,
+            "pnl_05_quantile_difference": -0.39027701681285976,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.933929025531616,
+            "position_max_abs_difference_shares": 7.031307877589477
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 18.136346889374035,
+          "pnl_std": 39.094038199098456,
+          "pnl_05_quantile": -20.073760531366617,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 11.856193737165404,
+            "financing": 4.272684544315285,
+            "dividends": 0.5516669241391976,
+            "trading_costs": -1.2406859859920603,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.1510792319313623e-12,
+          "pnl_05_quantile_minus_unhedged": 1.4475372448402766,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -153.932024860182,
+          "versus_reference": {
+            "paired_pnl_rmse": 13.83514155988556,
+            "paired_pnl_difference_mean": -1.8039423422828265,
+            "pathwise_pnl_difference_05_quantile": -24.39897743767912,
+            "pnl_05_quantile_difference": -1.5459011166761591,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.9385852356446424,
+            "position_max_abs_difference_shares": 4.9705377467941005
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261214,
+      "inner_paths": 512,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.2810247423357475,
+            "se": 0.5789154698420171,
+            "ci_low": 0.1463712713523413,
+            "ci_high": 2.4156782133191537
+          },
+          "gamma": {
+            "mean": -1.1927653686401958,
+            "se": 1.1143000268375824,
+            "ci_low": -3.376753289213813,
+            "ci_high": 0.9912225519334212
+          },
+          "vega_per_vol_point": {
+            "mean": -1.8765560674503983,
+            "se": 0.45953590945911427,
+            "ci_low": -2.7772298995930966,
+            "ci_high": -0.9758822353076999
+          },
+          "rho_per_100bp": {
+            "mean": -2.0289282309474412,
+            "se": 0.13058213342406733,
+            "ci_low": -2.2848645094830102,
+            "ci_high": -1.7729919524118722
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.252220995531514,
+            "se": 0.4397836921774504,
+            "ci_low": -3.1141811931873424,
+            "ci_high": -1.3902607978756856
+          },
+          "gamma": {
+            "mean": -0.46422537812932757,
+            "se": 0.8299641748875646,
+            "ci_low": -2.0909252693674123,
+            "ci_high": 1.162474513108757
+          },
+          "vega_per_vol_point": {
+            "mean": -0.5920469631362395,
+            "se": 0.33210220467636603,
+            "ci_low": -1.2429553234882484,
+            "ci_high": 0.05886139721576955
+          },
+          "rho_per_100bp": {
+            "mean": -0.6855737460365363,
+            "se": 0.031119241261501625,
+            "ci_low": -0.7465663381352906,
+            "ci_high": -0.624581153937782
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 15.844616233510802,
+            "se": 0.9637307938415305,
+            "ci_low": 13.95573858678926,
+            "ci_high": 17.733493880232345
+          },
+          "gamma": {
+            "mean": 1.6753554140086455,
+            "se": 2.6024658549343815,
+            "ci_low": -3.4253839326578426,
+            "ci_high": 6.776094760675134
+          },
+          "vega_per_vol_point": {
+            "mean": -0.5036296011316106,
+            "se": 0.16500034579375725,
+            "ci_low": -0.8270243363240208,
+            "ci_high": -0.1802348659392003
+          },
+          "rho_per_100bp": {
+            "mean": -0.21942191865520821,
+            "se": 0.023621499206000464,
+            "ci_low": -0.26571920635980933,
+            "ci_high": -0.1731246309506071
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 12.444546600726705,
+          "pnl_std": 23.594444623413573,
+          "pnl_05_quantile": -5.61500052328941,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 8.823489034480264,
+            "financing": 4.498259815351864,
+            "dividends": 0.46010964416711647,
+            "trading_costs": -2.3499484721414334,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.0178524689763435e-12,
+          "pnl_05_quantile_minus_unhedged": 13.64989940218581,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -134.36093382549072,
+          "versus_reference": {
+            "paired_pnl_rmse": 9.270249150644595,
+            "paired_pnl_difference_mean": -0.9326325792529224,
+            "pathwise_pnl_difference_05_quantile": -16.584093044669174,
+            "pnl_05_quantile_difference": -0.41927676564493765,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.7866596160990872,
+            "position_max_abs_difference_shares": 5.955017701247513
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 15.731908650006423,
+          "pnl_std": 33.03584591993941,
+          "pnl_05_quantile": -18.529912161145006,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 10.83414487422533,
+            "financing": 4.488013025609777,
+            "dividends": 0.4660194081502989,
+            "trading_costs": -1.068905236847853,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.2505552149377763e-12,
+          "pnl_05_quantile_minus_unhedged": 0.7349877643302136,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -128.15556422395352,
+          "versus_reference": {
+            "paired_pnl_rmse": 11.632897730844562,
+            "paired_pnl_difference_mean": -1.5585415233010156,
+            "pathwise_pnl_difference_05_quantile": -19.32206971711716,
+            "pnl_05_quantile_difference": -2.5877075076936364,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.7890065589376504,
+            "position_max_abs_difference_shares": 4.158281311529933
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261214,
+      "inner_paths": 1024,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.7035596523008625,
+            "se": 0.4899491148069178,
+            "ci_low": 0.74327703302205,
+            "ci_high": 2.663842271579675
+          },
+          "gamma": {
+            "mean": -1.4267819269896171,
+            "se": 0.9523840232492928,
+            "ci_low": -3.293420312009537,
+            "ci_high": 0.4398564580303028
+          },
+          "vega_per_vol_point": {
+            "mean": -2.352535431116958,
+            "se": 0.4265664287085964,
+            "ci_low": -3.1885902683996568,
+            "ci_high": -1.5164805938342596
+          },
+          "rho_per_100bp": {
+            "mean": -1.9629250500171547,
+            "se": 0.06790907987864142,
+            "ci_low": -2.0960244008025417,
+            "ci_high": -1.8298256992317674
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.344728177866277,
+            "se": 0.3475088634070673,
+            "ci_low": -3.0258330344525595,
+            "ci_high": -1.663623321279995
+          },
+          "gamma": {
+            "mean": -0.8044064105750179,
+            "se": 0.6597038641933884,
+            "ci_low": -2.0974022248559265,
+            "ci_high": 0.4885894037058909
+          },
+          "vega_per_vol_point": {
+            "mean": -0.7019054922423312,
+            "se": 0.2757835789445944,
+            "ci_low": -1.24243137450128,
+            "ci_high": -0.1613796099833824
+          },
+          "rho_per_100bp": {
+            "mean": -0.7045868996623078,
+            "se": 0.02255582244407735,
+            "ci_low": -0.7487954992943784,
+            "ci_high": -0.6603783000302372
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 18.21913343914519,
+            "se": 0.8850243083594282,
+            "ci_low": 16.484517669318286,
+            "ci_high": 19.95374920897209
+          },
+          "gamma": {
+            "mean": 1.6196927874627032,
+            "se": 2.3918343465754734,
+            "ci_low": -3.0682163888109897,
+            "ci_high": 6.307601963736396
+          },
+          "vega_per_vol_point": {
+            "mean": -0.432758536729745,
+            "se": 0.11663278158556115,
+            "ci_low": -0.661354588054165,
+            "ci_high": -0.20416248540532503
+          },
+          "rho_per_100bp": {
+            "mean": -0.18839787987795786,
+            "se": 0.016979674057884836,
+            "ci_low": -0.2216774295006403,
+            "ci_high": -0.15511833025527544
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 14.389668332722508,
+          "pnl_std": 25.80078507903249,
+          "pnl_05_quantile": -8.679246183387257,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 9.441036254483931,
+            "financing": 4.260202178785273,
+            "dividends": 0.5528912255301975,
+            "trading_costs": -2.560948995823073,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.6058265828178264e-12,
+          "pnl_05_quantile_minus_unhedged": 12.842051592819637,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -169.1598463791689,
+          "versus_reference": {
+            "paired_pnl_rmse": 9.132103811624837,
+            "paired_pnl_difference_mean": -1.14244929877219,
+            "pathwise_pnl_difference_05_quantile": -16.8414545670625,
+            "pnl_05_quantile_difference": -2.867166659126731,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.7325432482515308,
+            "position_max_abs_difference_shares": 4.465086957128278
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 18.61238979804541,
+          "pnl_std": 36.910361605363406,
+          "pnl_05_quantile": -18.233101564599366,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 12.369638471937128,
+            "financing": 4.232228336249291,
+            "dividends": 0.565669800125137,
+            "trading_costs": -1.251634480012318,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 8.135714324453147e-13,
+          "pnl_05_quantile_minus_unhedged": 3.288196211607527,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -148.59954192943582,
+          "versus_reference": {
+            "paired_pnl_rmse": 10.484011248024688,
+            "paired_pnl_difference_mean": -1.32789943361145,
+            "pathwise_pnl_difference_05_quantile": -20.222904608192096,
+            "pnl_05_quantile_difference": 0.29475785009109146,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.7403677335298323,
+            "position_max_abs_difference_shares": 4.4631684960612255
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261214,
+      "inner_paths": 1024,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.3259592424798998,
+            "se": 0.4142838244073061,
+            "ci_low": 0.5139778672640865,
+            "ci_high": 2.137940617695713
+          },
+          "gamma": {
+            "mean": -1.2239438457558505,
+            "se": 0.7988495200369937,
+            "ci_low": -2.7896601340954232,
+            "ci_high": 0.3417724425837223
+          },
+          "vega_per_vol_point": {
+            "mean": -2.0482223357069675,
+            "se": 0.35777901411358354,
+            "ci_low": -2.7494563177938196,
+            "ci_high": -1.3469883536201155
+          },
+          "rho_per_100bp": {
+            "mean": -1.9490439929801209,
+            "se": 0.0679466305041212,
+            "ci_low": -2.0822169416390452,
+            "ci_high": -1.8158710443211965
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.5051947557824676,
+            "se": 0.30241881377301233,
+            "ci_low": -3.097924739024881,
+            "ci_high": -1.912464772540054
+          },
+          "gamma": {
+            "mean": -0.7117484067279343,
+            "se": 0.5782719030416265,
+            "ci_low": -1.845140509960929,
+            "ci_high": 0.4216436965050605
+          },
+          "vega_per_vol_point": {
+            "mean": -0.5998899908755841,
+            "se": 0.23437987414535708,
+            "ci_low": -1.059266102901502,
+            "ci_high": -0.14051387884966632
+          },
+          "rho_per_100bp": {
+            "mean": -0.6946490418214324,
+            "se": 0.02217988771555874,
+            "ci_low": -0.7381208229250686,
+            "ci_high": -0.6511772607177961
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 15.862970174120449,
+            "se": 0.6974172367011479,
+            "ci_low": 14.496057507988791,
+            "ci_high": 17.229882840252106
+          },
+          "gamma": {
+            "mean": 1.24868936032381,
+            "se": 1.8813139214470826,
+            "ci_low": -2.438618169326187,
+            "ci_high": 4.935996889973807
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4497611202908684,
+            "se": 0.10386644367162376,
+            "ci_low": -0.6533356090895036,
+            "ci_high": -0.24618663149223322
+          },
+          "rho_per_100bp": {
+            "mean": -0.21279052548807964,
+            "se": 0.016435253599325805,
+            "ci_low": -0.24500303061953962,
+            "ci_high": -0.18057802035661966
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 12.343800209914525,
+          "pnl_std": 21.972500620573815,
+          "pnl_05_quantile": -7.99927665370421,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 8.603004840839459,
+            "financing": 4.466628047304312,
+            "dividends": 0.47048023401724653,
+            "trading_costs": -2.2089494911154772,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.141531313919586e-12,
+          "pnl_05_quantile_minus_unhedged": 11.265623271771009,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -138.14629110700184,
+          "versus_reference": {
+            "paired_pnl_rmse": 7.680718639554222,
+            "paired_pnl_difference_mean": -1.0333789700651037,
+            "pathwise_pnl_difference_05_quantile": -14.02668473410722,
+            "pnl_05_quantile_difference": -2.8035528960597373,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.6140445746717929,
+            "position_max_abs_difference_shares": 3.799651534655954
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 16.152089235096025,
+          "pnl_std": 31.29956393523952,
+          "pnl_05_quantile": -15.702487606931129,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 11.291863170224913,
+            "financing": 4.450067702305025,
+            "dividends": 0.47908634467416605,
+            "trading_costs": -1.081564560977021,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.3606893389805919e-12,
+          "pnl_05_quantile_minus_unhedged": 3.562412318544091,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -118.43051917360611,
+          "versus_reference": {
+            "paired_pnl_rmse": 8.848925276588158,
+            "paired_pnl_difference_mean": -1.1383609382114142,
+            "pathwise_pnl_difference_05_quantile": -17.145014816941853,
+            "pnl_05_quantile_difference": 0.23971704652024073,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.619468077844193,
+            "position_max_abs_difference_shares": 3.799651534655954
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261215,
+      "inner_paths": 128,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 3.920279645520877,
+            "se": 1.9083249313798938,
+            "ci_low": 0.18003150921651834,
+            "ci_high": 7.660527781825236
+          },
+          "gamma": {
+            "mean": 4.1101272735989385,
+            "se": 3.627085259944953,
+            "ci_low": -2.9988292047490734,
+            "ci_high": 11.21908375194695
+          },
+          "vega_per_vol_point": {
+            "mean": -4.730666339404225,
+            "se": 1.8716811818409544,
+            "ci_low": -8.399094046353758,
+            "ci_high": -1.0622386324546915
+          },
+          "rho_per_100bp": {
+            "mean": -2.1902912460861756,
+            "se": 0.36445009378200566,
+            "ci_low": -2.904600304061132,
+            "ci_high": -1.4759821881112192
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.949495929722881,
+            "se": 0.8975428195945899,
+            "ci_low": -4.70864753071076,
+            "ci_high": -1.1903443287350022
+          },
+          "gamma": {
+            "mean": -1.3380397182056103,
+            "se": 1.7768455486398576,
+            "ci_low": -4.820592999629948,
+            "ci_high": 2.1445135632187275
+          },
+          "vega_per_vol_point": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "rho_per_100bp": {
+            "mean": -0.6962172112510823,
+            "se": 0.06762860873783966,
+            "ci_low": -0.8287668487017952,
+            "ci_high": -0.5636675738003694
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 21.197427794989732,
+            "se": 2.980293152400256,
+            "ci_low": 15.356160552914048,
+            "ci_high": 27.038695037065416
+          },
+          "gamma": {
+            "mean": -4.924720433060332,
+            "se": 8.233880700994517,
+            "ci_low": -21.062830060008555,
+            "ci_high": 11.213389193887888
+          },
+          "vega_per_vol_point": {
+            "mean": -0.6242369977570852,
+            "se": 0.22587481009029417,
+            "ci_low": -1.066943490548874,
+            "ci_high": -0.18153050496529644
+          },
+          "rho_per_100bp": {
+            "mean": -0.23243033050772688,
+            "se": 0.05270574163062733,
+            "ci_low": -0.33573168588222696,
+            "ci_high": -0.1291289751332268
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 15.047602425258939,
+          "pnl_std": 26.044024607752313,
+          "pnl_05_quantile": -12.590672951871738,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 11.392369363628916,
+            "financing": 4.134339538590066,
+            "dividends": 0.5928001695485804,
+            "trading_costs": -3.768394316254709,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.319833131674386e-12,
+          "pnl_05_quantile_minus_unhedged": 8.930624824335155,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -160.65938286038113,
+          "versus_reference": {
+            "paired_pnl_rmse": 18.475447566919105,
+            "paired_pnl_difference_mean": -0.484515206235758,
+            "pathwise_pnl_difference_05_quantile": -30.730512530180135,
+            "pnl_05_quantile_difference": -6.778593427611213,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 1.7124612779998605,
+            "position_max_abs_difference_shares": 13.21471310969229
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 18.133808151649102,
+          "pnl_std": 39.702299394424955,
+          "pnl_05_quantile": -25.138423425967147,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 12.32510678883532,
+            "financing": 4.01950921896891,
+            "dividends": 0.6336323628990441,
+            "trading_costs": -1.5409278888002043,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.1572964808692632e-12,
+          "pnl_05_quantile_minus_unhedged": -3.617125649760254,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -148.12385878815653,
+          "versus_reference": {
+            "paired_pnl_rmse": 24.79561875806931,
+            "paired_pnl_difference_mean": -1.806481080007759,
+            "pathwise_pnl_difference_05_quantile": -46.99987277526398,
+            "pnl_05_quantile_difference": -6.61056401127669,
+            "position_comparisons": 996,
+            "position_rmse_shares": 1.8562671859645254,
+            "position_max_abs_difference_shares": 11.527096882209289
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261215,
+      "inner_paths": 128,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 3.2378283335814584,
+            "se": 1.6149552849005675,
+            "ci_low": 0.072574138533811,
+            "ci_high": 6.403082528629106
+          },
+          "gamma": {
+            "mean": 3.295264202019913,
+            "se": 3.0325359188127194,
+            "ci_low": -2.6483969806769343,
+            "ci_high": 9.238925384716762
+          },
+          "vega_per_vol_point": {
+            "mean": -4.052746760165176,
+            "se": 1.576486841848155,
+            "ci_low": -7.142604192288767,
+            "ci_high": -0.9628893280415851
+          },
+          "rho_per_100bp": {
+            "mean": -2.180179842901264,
+            "se": 0.36616270955361785,
+            "ci_low": -2.897845566107936,
+            "ci_high": -1.4625141196945926
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -3.09613571995912,
+            "se": 0.779194455574231,
+            "ci_low": -4.623328789837866,
+            "ci_high": -1.5689426500803745
+          },
+          "gamma": {
+            "mean": -1.0900528537829786,
+            "se": 1.5707600357166587,
+            "ci_low": -4.168685952142393,
+            "ci_high": 1.9885802445764367
+          },
+          "vega_per_vol_point": {
+            "mean": 0.0,
+            "se": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          },
+          "rho_per_100bp": {
+            "mean": -0.68586935624118,
+            "se": 0.06650342779470499,
+            "ci_low": -0.8162136795672581,
+            "ci_high": -0.5555250329151018
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 18.310597127932397,
+            "se": 2.3977129367307892,
+            "ci_low": 13.611166126674414,
+            "ci_high": 23.01002812919038
+          },
+          "gamma": {
+            "mean": -3.6527086828698243,
+            "se": 6.618452205860995,
+            "ci_low": -16.624636639756694,
+            "ci_high": 9.319219274017044
+          },
+          "vega_per_vol_point": {
+            "mean": -0.6242369977570834,
+            "se": 0.22587481009029398,
+            "ci_low": -1.066943490548872,
+            "ci_high": -0.181530504965295
+          },
+          "rho_per_100bp": {
+            "mean": -0.2558945810744806,
+            "se": 0.05112329800367477,
+            "ci_low": -0.35609440393258884,
+            "ci_high": -0.15569475821637235
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 13.023018952868346,
+          "pnl_std": 22.19549203557502,
+          "pnl_05_quantile": -11.132996182913615,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 10.353354145481235,
+            "financing": 4.356898576924572,
+            "dividends": 0.5055152083559008,
+            "trading_costs": -3.2053855567623013,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.0906830993917538e-12,
+          "pnl_05_quantile_minus_unhedged": 8.131903742561605,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -128.61919421322736,
+          "versus_reference": {
+            "paired_pnl_rmse": 15.574301316810727,
+            "paired_pnl_difference_mean": -0.3541602271112813,
+            "pathwise_pnl_difference_05_quantile": -25.828146224753624,
+            "pnl_05_quantile_difference": -5.937272425269143,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 1.4364011073774594,
+            "position_max_abs_difference_shares": 10.972540985674037
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 15.746265393409635,
+          "pnl_std": 33.6972572550358,
+          "pnl_05_quantile": -21.55532564695355,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 11.253247459651833,
+            "financing": 4.264894205115845,
+            "dividends": 0.5383224201188621,
+            "trading_costs": -1.3228352703458246,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.4246381851990009e-12,
+          "pnl_05_quantile_minus_unhedged": -2.2904257214783286,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -122.91886343843535,
+          "versus_reference": {
+            "paired_pnl_rmse": 20.95826090043447,
+            "paired_pnl_difference_mean": -1.5441847798978028,
+            "pathwise_pnl_difference_05_quantile": -38.03969238313559,
+            "pnl_05_quantile_difference": -5.613120993502179,
+            "position_comparisons": 996,
+            "position_rmse_shares": 1.5652240089645164,
+            "position_max_abs_difference_shares": 9.826834668608292
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261215,
+      "inner_paths": 512,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 2.338852754996071,
+            "se": 0.766018207083109,
+            "ci_low": 0.837484657611274,
+            "ci_high": 3.8402208523808685
+          },
+          "gamma": {
+            "mean": 0.22647217711482215,
+            "se": 1.477163083323074,
+            "ci_low": -2.668714265490462,
+            "ci_high": 3.1216586197201064
+          },
+          "vega_per_vol_point": {
+            "mean": -3.2588936692169748,
+            "se": 0.7452657767485423,
+            "ci_low": -4.719587750554346,
+            "ci_high": -1.7981995878796035
+          },
+          "rho_per_100bp": {
+            "mean": -1.8934956562771676,
+            "se": 0.0969146293576694,
+            "ci_low": -2.0834448393932425,
+            "ci_high": -1.7035464731610928
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.6168223437975486,
+            "se": 0.3984833206478848,
+            "ci_low": -3.397835300707307,
+            "ci_high": -1.83580938688779
+          },
+          "gamma": {
+            "mean": -0.5147064460295114,
+            "se": 0.7719474400161367,
+            "ci_low": -2.0276956264189914,
+            "ci_high": 0.9982827343599685
+          },
+          "vega_per_vol_point": {
+            "mean": -0.43273362810078786,
+            "se": 0.3065811546911516,
+            "ci_low": -1.0336216496341315,
+            "ci_high": 0.16815439343255578
+          },
+          "rho_per_100bp": {
+            "mean": -0.7461146816797681,
+            "se": 0.033311436747391274,
+            "ci_low": -0.8114038979779373,
+            "ci_high": -0.6808254653815989
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 19.377846657586467,
+            "se": 1.364791783670538,
+            "ci_low": 16.702903915196107,
+            "ci_high": 22.052789399976827
+          },
+          "gamma": {
+            "mean": 2.965595724007085,
+            "se": 3.6893927744305444,
+            "ci_low": -4.26548123869889,
+            "ci_high": 10.196672686713061
+          },
+          "vega_per_vol_point": {
+            "mean": -0.39235577624464546,
+            "se": 0.12802820464404868,
+            "ci_low": -0.6432864463522976,
+            "ci_high": -0.14142510613699327
+          },
+          "rho_per_100bp": {
+            "mean": -0.19834496962867876,
+            "se": 0.02454996199783099,
+            "ci_low": -0.24646201096625317,
+            "ci_high": -0.15022792829110435
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 15.130828744175814,
+          "pnl_std": 26.767855207056243,
+          "pnl_05_quantile": -7.9392751990379224,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 10.456701953112761,
+            "financing": 4.247796296193029,
+            "dividends": 0.5579925850566365,
+            "trading_costs": -2.8281497599327157,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.6271428648906294e-12,
+          "pnl_05_quantile_minus_unhedged": 13.58202257716897,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -159.66723822828257,
+          "versus_reference": {
+            "paired_pnl_rmse": 10.905161409855255,
+            "paired_pnl_difference_mean": -0.4012888873188855,
+            "pathwise_pnl_difference_05_quantile": -17.78124130503437,
+            "pnl_05_quantile_difference": -2.127195674777397,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.894151862649911,
+            "position_max_abs_difference_shares": 7.165636320626227
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 19.454622757333038,
+          "pnl_std": 38.08758920630297,
+          "pnl_05_quantile": -20.137219613893876,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 13.283821352748012,
+            "financing": 4.20577524609925,
+            "dividends": 0.5754353488954996,
+            "trading_costs": -1.3068968601558215,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.0871303857129533e-12,
+          "pnl_05_quantile_minus_unhedged": 1.384078162313017,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -141.216950726216,
+          "versus_reference": {
+            "paired_pnl_rmse": 11.606960324560095,
+            "paired_pnl_difference_mean": -0.4856664743238204,
+            "pathwise_pnl_difference_05_quantile": -20.297874204550318,
+            "pnl_05_quantile_difference": -1.6093601992034188,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.8897292247480143,
+            "position_max_abs_difference_shares": 6.326134590417606
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261215,
+      "inner_paths": 512,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.8597764099154788,
+            "se": 0.6445131526834128,
+            "ci_low": 0.5965538430936597,
+            "ci_high": 3.122998976737298
+          },
+          "gamma": {
+            "mean": 0.22771790763943778,
+            "se": 1.2293092662774112,
+            "ci_low": -2.181683980125581,
+            "ci_high": 2.6371197954044563
+          },
+          "vega_per_vol_point": {
+            "mean": -2.784435178179137,
+            "se": 0.6224253121798927,
+            "ci_low": -4.004366373117793,
+            "ci_high": -1.564503983240481
+          },
+          "rho_per_100bp": {
+            "mean": -1.8813773001525635,
+            "se": 0.09707010136699037,
+            "ci_low": -2.0716312028075117,
+            "ci_high": -1.6911233974976154
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.728344672081505,
+            "se": 0.34841627304767153,
+            "ci_low": -3.411228018882596,
+            "ci_high": -2.045461325280414
+          },
+          "gamma": {
+            "mean": -0.45358588727120774,
+            "se": 0.6841281664731618,
+            "ci_low": -1.7944524543679903,
+            "ci_high": 0.8872806798255748
+          },
+          "vega_per_vol_point": {
+            "mean": -0.3647232938562899,
+            "se": 0.25870333652194766,
+            "ci_low": -0.8717725161196389,
+            "ci_high": 0.14232592840705915
+          },
+          "rho_per_100bp": {
+            "mean": -0.7351831605118009,
+            "se": 0.032754503166378277,
+            "ci_low": -0.7993808070494037,
+            "ci_high": -0.670985513974198
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 16.915549912155207,
+            "se": 1.0876743215190803,
+            "ci_low": 14.783747415068829,
+            "ci_high": 19.047352409241583
+          },
+          "gamma": {
+            "mean": 2.329589848911828,
+            "se": 2.936853364862535,
+            "ci_low": -3.4265369740938527,
+            "ci_high": 8.085716671917508
+          },
+          "vega_per_vol_point": {
+            "mean": -0.42636094336689345,
+            "se": 0.12319953041234345,
+            "ci_low": -0.667827585887327,
+            "ci_high": -0.18489430084645986
+          },
+          "rho_per_100bp": {
+            "mean": -0.22273761523878943,
+            "se": 0.023801605622790076,
+            "ci_low": -0.26938790503368276,
+            "ci_high": -0.17608732544389613
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 13.041276576830269,
+          "pnl_std": 22.84946585055464,
+          "pnl_05_quantile": -6.582660596388706,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 9.526285662983357,
+            "financing": 4.457715104592059,
+            "dividends": 0.4744035422986605,
+            "trading_costs": -2.4297643119128383,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.6786572132332367e-12,
+          "pnl_05_quantile_minus_unhedged": 12.682239329086514,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -132.54304998374187,
+          "versus_reference": {
+            "paired_pnl_rmse": 9.160857471666457,
+            "paired_pnl_difference_mean": -0.33590260314936043,
+            "pathwise_pnl_difference_05_quantile": -14.760374717437486,
+            "pnl_05_quantile_difference": -1.3869368387442336,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.7482702861999047,
+            "position_max_abs_difference_shares": 5.996246705192561
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 16.850761345769907,
+          "pnl_std": 32.35467243752135,
+          "pnl_05_quantile": -17.578602960100852,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 12.0504214522786,
+            "financing": 4.428459305588457,
+            "dividends": 0.4871265615011599,
+            "trading_costs": -1.127882552467338,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.0729195309977513e-12,
+          "pnl_05_quantile_minus_unhedged": 1.6862969653743676,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -115.43643414375984,
+          "versus_reference": {
+            "paired_pnl_rmse": 9.684862875639704,
+            "paired_pnl_difference_mean": -0.4396888275375293,
+            "pathwise_pnl_difference_05_quantile": -17.141643765917113,
+            "pnl_05_quantile_difference": -1.6363983066494825,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.7472328659542468,
+            "position_max_abs_difference_shares": 5.413798768485364
+          }
+        }
+      }
+    },
+    {
+      "product": "snowball",
+      "inner_seed": 20261215,
+      "inner_paths": 1024,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 2.213448461014889,
+            "se": 0.5317143888416326,
+            "ci_low": 1.171307408823592,
+            "ci_high": 3.255589513206186
+          },
+          "gamma": {
+            "mean": -0.3930724351800756,
+            "se": 1.0276564549996074,
+            "ci_low": -2.4072420754593575,
+            "ci_high": 1.6210972050992063
+          },
+          "vega_per_vol_point": {
+            "mean": -3.2027277065253874,
+            "se": 0.5177003937933896,
+            "ci_low": -4.217401833142606,
+            "ci_high": -2.1880535799081686
+          },
+          "rho_per_100bp": {
+            "mean": -0.9690643393466425,
+            "se": 0.9930671107695715,
+            "ci_low": -2.9154401106861974,
+            "ci_high": 0.9773114319929126
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.5607148890716758,
+            "se": 0.2718457765514635,
+            "ci_low": -3.093522820461853,
+            "ci_high": -2.0279069576814988
+          },
+          "gamma": {
+            "mean": -0.7114829165608283,
+            "se": 0.5548268407973803,
+            "ci_low": -1.798923542179802,
+            "ci_high": 0.3759577090581454
+          },
+          "vega_per_vol_point": {
+            "mean": -0.5639421460371168,
+            "se": 0.25238991857877413,
+            "ci_low": -1.0586172965124971,
+            "ci_high": -0.06926699556173643
+          },
+          "rho_per_100bp": {
+            "mean": -0.7980841821596674,
+            "se": 0.06667936289446652,
+            "ci_low": -0.9287733319448946,
+            "ci_high": -0.6673950323744401
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 19.87612861802512,
+            "se": 0.9906682304590564,
+            "ci_low": 17.934454565697397,
+            "ci_high": 21.817802670352844
+          },
+          "gamma": {
+            "mean": 1.943801771011965,
+            "se": 2.6899483193807012,
+            "ci_low": -3.3284000552481112,
+            "ci_high": 7.216003597272041
+          },
+          "vega_per_vol_point": {
+            "mean": -0.44196771174923255,
+            "se": 0.09048427424029158,
+            "ci_low": -0.6193136304274445,
+            "ci_high": -0.2646217930710206
+          },
+          "rho_per_100bp": {
+            "mean": -0.18656595751554483,
+            "se": 0.016900940596660037,
+            "ci_low": -0.2196911923898485,
+            "ci_high": -0.15344072264124117
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 8.610128595390217,
+          "pnl_std": 68.46165545948239,
+          "pnl_05_quantile": -21.521297776206893,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 0.0,
+            "financing": 5.913640925644185,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 2.2737367544323206e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 15.416983047436778,
+          "pnl_std": 24.917952864383604,
+          "pnl_05_quantile": -4.505041769773584,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 10.632018294818725,
+            "financing": 4.181163136239902,
+            "dividends": 0.5802076301759121,
+            "trading_costs": -2.672893683543864,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 1.20570220474292e-12,
+          "pnl_05_quantile_minus_unhedged": 17.01625600643331,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -166.21614663254175,
+          "versus_reference": {
+            "paired_pnl_rmse": 9.503850574211814,
+            "paired_pnl_difference_mean": -0.11513458405792161,
+            "pathwise_pnl_difference_05_quantile": -17.938705133348947,
+            "pnl_05_quantile_difference": 1.3070377544869416,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.7390422673288429,
+            "position_max_abs_difference_shares": 5.595389158817042
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 19.88245077833822,
+          "pnl_std": 37.61834864804938,
+          "pnl_05_quantile": -18.634593830320654,
+          "mean_attribution": {
+            "premium": 1005.9060449188067,
+            "stock_moves": 13.734834145699443,
+            "financing": 4.154602876715915,
+            "dividends": 0.5926610647162683,
+            "trading_costs": -1.2961349785395673,
+            "note_payments": -1003.2095572490603
+          },
+          "maximum_ledger_gap": 9.592326932761353e-13,
+          "pnl_05_quantile_minus_unhedged": 2.8867039458862394,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -140.9683342733346,
+          "versus_reference": {
+            "paired_pnl_rmse": 9.72849339130982,
+            "paired_pnl_difference_mean": -0.057838453318636095,
+            "pathwise_pnl_difference_05_quantile": -18.408688045738444,
+            "pnl_05_quantile_difference": -0.10673441563019637,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.7398852412550145,
+            "position_max_abs_difference_shares": 4.132690727373909
+          }
+        }
+      }
+    },
+    {
+      "product": "fcn",
+      "inner_seed": 20261215,
+      "inner_paths": 1024,
+      "greeks": {
+        "inception": {
+          "delta": {
+            "mean": 1.7682256152161258,
+            "se": 0.44903980718736836,
+            "ci_low": 0.8881237655040979,
+            "ci_high": 2.648327464928154
+          },
+          "gamma": {
+            "mean": -0.32525278097203203,
+            "se": 0.8589655391991882,
+            "ci_low": -2.008794301763422,
+            "ci_high": 1.3582887398193584
+          },
+          "vega_per_vol_point": {
+            "mean": -2.76247664125117,
+            "se": 0.4341580268731765,
+            "ci_low": -3.613410737521545,
+            "ci_high": -1.9115425449807946
+          },
+          "rho_per_100bp": {
+            "mean": -1.1265504880777455,
+            "se": 0.8241215703823294,
+            "ci_low": -2.741799084909658,
+            "ci_high": 0.48869810875416686
+          }
+        },
+        "pre_KO_at_barrier": {
+          "delta": {
+            "mean": -2.671953384987849,
+            "se": 0.23676497243992647,
+            "ci_low": -3.1360042037707103,
+            "ci_high": -2.2079025662049876
+          },
+          "gamma": {
+            "mean": -0.5875680428287606,
+            "se": 0.49223667126283216,
+            "ci_low": -1.5523341903737673,
+            "ci_high": 0.37719810471624604
+          },
+          "vega_per_vol_point": {
+            "mean": -0.47890078411917286,
+            "se": 0.21458888651648372,
+            "ci_low": -0.8994872731740222,
+            "ci_high": -0.05831429506432351
+          },
+          "rho_per_100bp": {
+            "mean": -0.7881365184007022,
+            "se": 0.06674269508990692,
+            "ci_low": -0.9189497970080545,
+            "ci_high": -0.65732323979335
+          }
+        },
+        "near_KI_above_barrier": {
+          "delta": {
+            "mean": 17.350151784349947,
+            "se": 0.7929672222990736,
+            "ci_low": 15.795964587723038,
+            "ci_high": 18.904338980976856
+          },
+          "gamma": {
+            "mean": 1.5727983438730702,
+            "se": 2.1522945003264113,
+            "ci_low": -2.6456213608902113,
+            "ci_high": 5.791218048636352
+          },
+          "vega_per_vol_point": {
+            "mean": -0.4759728788714818,
+            "se": 0.08705257082221396,
+            "ci_low": -0.6465927824446388,
+            "ci_high": -0.30535297529832484
+          },
+          "rho_per_100bp": {
+            "mean": -0.2111326771963018,
+            "se": 0.016369324770838488,
+            "ci_low": -0.24321596419838373,
+            "ci_high": -0.17904939019421987
+          }
+        }
+      },
+      "policies": {
+        "unhedged": {
+          "mean_pnl": 6.883025719613602,
+          "pnl_std": 57.87121099021371,
+          "pnl_05_quantile": -19.26489992547522,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 0.0,
+            "financing": 5.870389140744493,
+            "dividends": 0.0,
+            "trading_costs": 0.0,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.3447910280083306e-13,
+          "pnl_05_quantile_minus_unhedged": 0.0,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": 0.0,
+          "versus_reference": {
+            "paired_pnl_rmse": 0.0,
+            "paired_pnl_difference_mean": 0.0,
+            "pathwise_pnl_difference_05_quantile": 0.0,
+            "pnl_05_quantile_difference": 0.0,
+            "position_comparisons": 0,
+            "position_rmse_shares": null,
+            "position_max_abs_difference_shares": null
+          }
+        },
+        "daily": {
+          "mean_pnl": 13.307378966801336,
+          "pnl_std": 21.288353997601895,
+          "pnl_05_quantile": -3.541545255333702,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 9.70716955494713,
+            "financing": 4.399424426310744,
+            "dividends": 0.49384757103464666,
+            "trading_costs": -2.3056991643601243,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 2.4016344468691386e-12,
+          "pnl_05_quantile_minus_unhedged": 15.723354670141518,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -132.42703672094282,
+          "versus_reference": {
+            "paired_pnl_rmse": 8.031075322794367,
+            "paired_pnl_difference_mean": -0.06980021317829299,
+            "pathwise_pnl_difference_05_quantile": -15.21090060924675,
+            "pnl_05_quantile_difference": 1.6541785023107707,
+            "position_comparisons": 4725,
+            "position_rmse_shares": 0.6180852433925618,
+            "position_max_abs_difference_shares": 4.696246450179721
+          }
+        },
+        "every_5_days": {
+          "mean_pnl": 17.23738086539369,
+          "pnl_std": 31.975562508212185,
+          "pnl_05_quantile": -16.21553108480859,
+          "mean_attribution": {
+            "premium": 1008.2326104945956,
+            "stock_moves": 12.460459696863245,
+            "financing": 4.383140444786467,
+            "dividends": 0.5023788051070476,
+            "trading_costs": -1.1212346602320797,
+            "note_payments": -1007.2199739157269
+          },
+          "maximum_ledger_gap": 1.4352963262354024e-12,
+          "pnl_05_quantile_minus_unhedged": 3.049368840666631,
+          "pathwise_pnl_difference_vs_unhedged_05_quantile": -116.75469458802041,
+          "versus_reference": {
+            "paired_pnl_rmse": 8.192903055409841,
+            "paired_pnl_difference_mean": -0.05306930791374609,
+            "pathwise_pnl_difference_05_quantile": -15.288597507567346,
+            "pnl_05_quantile_difference": -0.27332643135721923,
+            "position_comparisons": 996,
+            "position_rmse_shares": 0.6205681564037658,
+            "position_max_abs_difference_shares": 3.552113386144299
+          }
+        }
+      }
+    }
+  ]
+}
