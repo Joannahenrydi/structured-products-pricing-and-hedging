@@ -1,5 +1,9 @@
 # Q-Quant Research | Structured Products Pricing and Hedging
 
+## [VIX, realized variance and delta hedging](results/volatility/README.md)
+
+VIX exceeded subsequent realized volatility in 91 of 108 monthly windows, yet the mean variance gap was statistically uncertain. A separate modeled call study reconciles gamma, theta, vega and hedge costs on the same index paths.
+
 ## Executive Summary
 
 The engine prices configurable single-name Snowballs and FCNs under risk-neutral GBM, estimates Greeks and simulates issuer-side Delta hedging. Phase 1 retains the European Monte Carlo benchmark against Black–Scholes.
